@@ -1,0 +1,71 @@
+{
+  "adopted": false,
+  "decided_at": "2026-12-14T00:25+0530",
+  "contract": "docs/PROTOCOL.md §10.23 (time box renewed 2026-12-13 23:20; started 00:04, decided 00:25)",
+  "reason": "No GS-4 candidate met the first adoption criterion (GS-2 rim-press at +-2 mm, 50 seeds: at most 5/50 spike episodes and 0 drops). The best candidate (fingers locked at the grasped width by joint equality constraints, solref 0.02, plus pad solref 0.01) removed the kN-scale blow-ups (worst taxel 148 N vs 78,412 N) with 0 drops, but still had 23/50 spike episodes. Unsaturated position servos on the finger tendon did not help (12-20 of 20 spike episodes in screening; several variants dropped the peg). Because criterion 1 failed, grasp hold, acceptance and expert runs on a candidate were not needed and were not run; the 23:20 physics stays frozen and the spikes are disclosed (§10.16, §10.20, §10.24).",
+  "physics_changed": false,
+  "acceptance_file": "sim/acceptance_results.json (unchanged; sim/ not edited)",
+  "expert_rates": null,
+  "expert_rates_note": "not run: no candidate passed the first criterion, and the expert on the unchanged physics is unchanged",
+  "protocol": {
+    "script": "GS-4 probe, a development script kept outside the repository (sha256 c38f29e313555c45e926edee2533dbf7f782822bd5d5e90a4be7f27f4ef53081): the GS-2 probe (sha256 bbca5aed2c8d89be903bbb0ffc2eb0559c182bdf63428a0fadcb52550fddb961) plus the GS-4 options, run as 'rates --levels 2' on a copy of sim/ taken at the start of GS-4 (identical to the current sim/, which was not edited). Candidates are applied by wrapping scene.build_spec; sim/ is never changed.",
+    "description": "steps 0-99 free-space jitter U(+-2 mm) per axis; steps 100-299 servo to true hole + 3 mm (random direction), -1 mm/step + jitter, force limiter active; spike = any |tared taxel| > 70 N or |wrist force| > 150 N in the unclipped 20 Hz signal",
+    "seeds": "3000..3049 (50); screening used 3000..3019 (20)"
+  },
+  "spike_rates_before": {
+    "file": "results/proofs/gs4/rates_none_j2_n50.json",
+    "n_spike_episodes": 42,
+    "n_taxel_over_70": 42,
+    "n_wrist_over_150": 15,
+    "n_peg_dropped": 0,
+    "max_abs_taxel_n_median": 5378.091964304327,
+    "max_abs_taxel_n_worst": 78412.33924114279,
+    "max_wrist_force_n_median": 99.55314626210057,
+    "max_wrist_force_n_worst": 183.17349188279434
+  },
+  "spike_rates_after_best_candidate": {
+    "candidate": "lock_sr0p02+padsr0p01",
+    "file": "results/proofs/gs4/rates_lock_sr0p02_padsr0p01_j2_n50.json",
+    "n_spike_episodes": 23,
+    "n_taxel_over_70": 23,
+    "n_wrist_over_150": 19,
+    "n_peg_dropped": 0,
+    "max_abs_taxel_n_median": 58.628944584176125,
+    "max_abs_taxel_n_worst": 148.48085829319626,
+    "max_wrist_force_n_median": 112.87922788540425,
+    "max_wrist_force_n_worst": 175.4452543605098
+  },
+  "other_50_seed_candidate": {
+    "candidate": "lock",
+    "file": "results/proofs/gs4/rates_lock_j2_n50.json",
+    "n_spike_episodes": 29,
+    "n_taxel_over_70": 29,
+    "n_wrist_over_150": 21,
+    "n_peg_dropped": 0,
+    "max_abs_taxel_n_worst": 256.13783076055654
+  },
+  "drops": {
+    "before": 0,
+    "best_candidate": 0,
+    "grasp_hold_100": "not run (criterion 1 failed)"
+  },
+  "parameters": {
+    "pos_dX_kvY": "gripper actuator8 as an unsaturated position servo on the finger tendon: target = peg radius - X mm, kp = 140 N / X, kv = Y N s/m, forcerange +-1000 N (ctrl unused)",
+    "lock[_srT][_z]": "after the one-off grasp, each finger joint held at its grasped position by a joint equality constraint (solref T, default 0.004; solimp 0.95 0.99 0.001); _z also removes the 140 N actuator force",
+    "padsrT": "pad-peg contact solref (T, 1) instead of (0.004, 1)"
+  },
+  "screening_20_seeds": "results/proofs/gs4/rates_*_scr20.json: 17 files = 16 candidates listed here + padsr0p02, which is not counted as a candidate (see the end). Spike episodes out of 20: pos_d1_kv2000 20 (5 drops), pos_d1_kv200 20, pos_d0p3_kv200 20 (18 drops), pos_d1_kv200+padsr0p02 20 (20 drops), pos_d0p3_kv200+padsr0p02 15 (20 drops), pos_d0p3_kv50+padsr0p01 12 (20 drops), pos_d1_kv200+padsr0p01 16, pos_d2_kv200+padsr0p01 14, pos_d2_kv500+padsr0p01 18 (1 drop), lock 13, lock_z 14 (1 drop), lock+padsr0p01 10, lock_z+padsr0p01 12, lock_sr0p02+padsr0p01 9, lock_sr0p01 10, lock+padsr0p01+imp1 11. The 9 position-servo variants (pos_*) had 12-20 of 20. padsr0p02 alone (7 of 20, 0 drops) is invalid: the fingers pass through the peg during the grasp, so its 0 drops are measured against an already-lost grasp.",
+  "test": "tests/test_grasp_spike.py: raw-spike test marked xfail(strict=True) pointing here; new passing test that the observed (clipped) channels stay within the §10.16 limits (1 passed, 1 xfailed, 2026-12-14)",
+  "mujoco": "4.1.0",
+  "evidence_dir": "results/proofs/gs4/ (copies of the probe's summary files; no checkpoints)",
+  "n_screening_files": 17,
+  "n_screening_candidates": 16,
+  "baseline_vs_gs2": {
+    "gs2_file": "results/proofs/gs4/gs2_rates_none.json",
+    "gs2_at_2mm": "43/50 spike episodes (taxel > 70 N 41, wrist > 150 N 25, 0 drops)",
+    "gs4_at_2mm": "42/50 spike episodes (taxel > 70 N 42, wrist > 150 N 15, 0 drops)",
+    "same": "seeds 3000..3049, per-episode RNG (default_rng(seed + 1)), protocol text, spike thresholds (70 N taxel, 150 N wrist), MuJoCo 4.1.0, OMP 2 threads; the rates code path of the two probes is the same (the GS-4 probe only adds candidate options)",
+    "different": "the simulator code. Of the sim/ files, only sim/env.py differs between the GS-2 copy (taken 2026-12-09 23:07, sha256 1a38cddd...) and the GS-4 copy (= current sim/env.py, sha256 3ded963c...). The current env.py casts the action to float32 before the clip and adds the §10.4 wind-up guard (while over the wrist-force limit the target z is raised to at most 1 mm below the end effector).",
+    "conclusion": "The baseline changed because GS-4 ran on the current simulator and GS-2 on the earlier one. Both changes act in the press phase, where the spikes occur; which of the two moves the count was not isolated (no run with only one of them). The adoption bar was applied to GS-4 numbers against the GS-4 baseline, on the same simulator."
+  }
+}

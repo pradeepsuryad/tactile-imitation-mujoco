@@ -1,0 +1,1808 @@
+{
+  "a_items": {
+    "act:_synth_touch": {
+      "dataset_root": "data/lerobot/_synth_touch",
+      "dataset_sha256": "a6c23d2a4e2f07fffe872e59acb8b570a5d1bd29763123c519fed3c806c6c3fe",
+      "rows": 2684,
+      "train_episodes": 18,
+      "delta_indices": {
+        "action": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ]
+      },
+      "items_checked": 2684,
+      "items_identical": true,
+      "first_difference": null,
+      "getitems_identical": true,
+      "getitems_first_difference": null,
+      "dataloader_epoch": {
+        "num_workers_0": {
+          "batches_compared": 42,
+          "identical": true,
+          "first_difference": null
+        },
+        "num_workers_2": {
+          "batches_compared": 42,
+          "identical": true,
+          "first_difference": null
+        }
+      },
+      "item_dtypes_shapes": {
+        "observation.state": "torch.float32[4]",
+        "observation.environment_state": "torch.float32[26]",
+        "action": "torch.float32[20, 3]",
+        "timestamp": "torch.float32[]",
+        "frame_index": "torch.int64[]",
+        "episode_index": "torch.int64[]",
+        "index": "torch.int64[]",
+        "task_index": "torch.int64[]",
+        "action_is_pad": "torch.bool[20]",
+        "task": "str"
+      },
+      "items_with_padding": {
+        "action_is_pad": 342
+      },
+      "identical": true,
+      "proof_run": "run_1"
+    },
+    "diffusion:_synth_touch": {
+      "dataset_root": "data/lerobot/_synth_touch",
+      "dataset_sha256": "a6c23d2a4e2f07fffe872e59acb8b570a5d1bd29763123c519fed3c806c6c3fe",
+      "rows": 2684,
+      "train_episodes": 18,
+      "delta_indices": {
+        "observation.state": [
+          -1,
+          0
+        ],
+        "observation.environment_state": [
+          -1,
+          0
+        ],
+        "action": [
+          -1,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "items_checked": 2684,
+      "items_identical": true,
+      "first_difference": null,
+      "getitems_identical": true,
+      "getitems_first_difference": null,
+      "dataloader_epoch": {
+        "num_workers_0": {
+          "batches_compared": 40,
+          "identical": true,
+          "first_difference": null
+        },
+        "num_workers_2": {
+          "batches_compared": 40,
+          "identical": true,
+          "first_difference": null
+        }
+      },
+      "item_dtypes_shapes": {
+        "observation.state": "torch.float32[2, 4]",
+        "observation.environment_state": "torch.float32[2, 26]",
+        "action": "torch.float32[16, 3]",
+        "timestamp": "torch.float32[]",
+        "frame_index": "torch.int64[]",
+        "episode_index": "torch.int64[]",
+        "index": "torch.int64[]",
+        "task_index": "torch.int64[]",
+        "observation.state_is_pad": "torch.bool[2]",
+        "observation.environment_state_is_pad": "torch.bool[2]",
+        "action_is_pad": "torch.bool[16]",
+        "task": "str"
+      },
+      "items_with_padding": {
+        "observation.state_is_pad": 18,
+        "observation.environment_state_is_pad": 18,
+        "action_is_pad": 270
+      },
+      "identical": true,
+      "proof_run": "run_1"
+    },
+    "act:_synth_notouch": {
+      "dataset_root": "data/lerobot/_synth_notouch",
+      "dataset_sha256": "f5c09f7ea36ad9c0e41a4071b7a9d9e2dc4e9d278f4135ac8484a06b01a105f1",
+      "rows": 2684,
+      "train_episodes": 18,
+      "delta_indices": {
+        "action": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ]
+      },
+      "items_checked": 2684,
+      "items_identical": true,
+      "first_difference": null,
+      "getitems_identical": true,
+      "getitems_first_difference": null,
+      "dataloader_epoch": {
+        "num_workers_0": {
+          "batches_compared": 42,
+          "identical": true,
+          "first_difference": null
+        },
+        "num_workers_2": {
+          "batches_compared": 42,
+          "identical": true,
+          "first_difference": null
+        }
+      },
+      "item_dtypes_shapes": {
+        "observation.state": "torch.float32[4]",
+        "observation.environment_state": "torch.float32[2]",
+        "action": "torch.float32[20, 3]",
+        "timestamp": "torch.float32[]",
+        "frame_index": "torch.int64[]",
+        "episode_index": "torch.int64[]",
+        "index": "torch.int64[]",
+        "task_index": "torch.int64[]",
+        "action_is_pad": "torch.bool[20]",
+        "task": "str"
+      },
+      "items_with_padding": {
+        "action_is_pad": 342
+      },
+      "identical": true,
+      "proof_run": "run_1"
+    },
+    "diffusion:_synth_notouch": {
+      "dataset_root": "data/lerobot/_synth_notouch",
+      "dataset_sha256": "f5c09f7ea36ad9c0e41a4071b7a9d9e2dc4e9d278f4135ac8484a06b01a105f1",
+      "rows": 2684,
+      "train_episodes": 18,
+      "delta_indices": {
+        "observation.state": [
+          -1,
+          0
+        ],
+        "observation.environment_state": [
+          -1,
+          0
+        ],
+        "action": [
+          -1,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "items_checked": 2684,
+      "items_identical": true,
+      "first_difference": null,
+      "getitems_identical": true,
+      "getitems_first_difference": null,
+      "dataloader_epoch": {
+        "num_workers_0": {
+          "batches_compared": 40,
+          "identical": true,
+          "first_difference": null
+        },
+        "num_workers_2": {
+          "batches_compared": 40,
+          "identical": true,
+          "first_difference": null
+        }
+      },
+      "item_dtypes_shapes": {
+        "observation.state": "torch.float32[2, 4]",
+        "observation.environment_state": "torch.float32[2, 2]",
+        "action": "torch.float32[16, 3]",
+        "timestamp": "torch.float32[]",
+        "frame_index": "torch.int64[]",
+        "episode_index": "torch.int64[]",
+        "index": "torch.int64[]",
+        "task_index": "torch.int64[]",
+        "observation.state_is_pad": "torch.bool[2]",
+        "observation.environment_state_is_pad": "torch.bool[2]",
+        "action_is_pad": "torch.bool[16]",
+        "task": "str"
+      },
+      "items_with_padding": {
+        "observation.state_is_pad": 18,
+        "observation.environment_state_is_pad": 18,
+        "action_is_pad": 270
+      },
+      "identical": true,
+      "proof_run": "run_1"
+    },
+    "act:tactile_touch": {
+      "dataset_root": "data/lerobot/tactile_touch",
+      "dataset_sha256": "11f6082537122382e991f595e1633e255af76f4fb2579f537e9a156522863523",
+      "rows": 17014,
+      "train_episodes": 215,
+      "delta_indices": {
+        "action": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ]
+      },
+      "items_checked": 17014,
+      "items_identical": true,
+      "first_difference": null,
+      "getitems_identical": true,
+      "getitems_first_difference": null,
+      "dataloader_epoch": {
+        "num_workers_0": {
+          "batches_compared": 266,
+          "identical": true,
+          "first_difference": null
+        },
+        "num_workers_2": {
+          "batches_compared": 266,
+          "identical": true,
+          "first_difference": null
+        }
+      },
+      "item_dtypes_shapes": {
+        "observation.state": "torch.float32[4]",
+        "observation.environment_state": "torch.float32[26]",
+        "action": "torch.float32[20, 3]",
+        "timestamp": "torch.float32[]",
+        "frame_index": "torch.int64[]",
+        "episode_index": "torch.int64[]",
+        "index": "torch.int64[]",
+        "task_index": "torch.int64[]",
+        "action_is_pad": "torch.bool[20]",
+        "task": "str"
+      },
+      "items_with_padding": {
+        "action_is_pad": 4085
+      },
+      "identical": true,
+      "proof_run": "run_1"
+    },
+    "diffusion:tactile_touch": {
+      "dataset_root": "data/lerobot/tactile_touch",
+      "dataset_sha256": "11f6082537122382e991f595e1633e255af76f4fb2579f537e9a156522863523",
+      "rows": 17014,
+      "train_episodes": 215,
+      "delta_indices": {
+        "observation.state": [
+          -1,
+          0
+        ],
+        "observation.environment_state": [
+          -1,
+          0
+        ],
+        "action": [
+          -1,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "items_checked": 17014,
+      "items_identical": true,
+      "first_difference": null,
+      "getitems_identical": true,
+      "getitems_first_difference": null,
+      "dataloader_epoch": {
+        "num_workers_0": {
+          "batches_compared": 243,
+          "identical": true,
+          "first_difference": null
+        },
+        "num_workers_2": {
+          "batches_compared": 243,
+          "identical": true,
+          "first_difference": null
+        }
+      },
+      "item_dtypes_shapes": {
+        "observation.state": "torch.float32[2, 4]",
+        "observation.environment_state": "torch.float32[2, 26]",
+        "action": "torch.float32[16, 3]",
+        "timestamp": "torch.float32[]",
+        "frame_index": "torch.int64[]",
+        "episode_index": "torch.int64[]",
+        "index": "torch.int64[]",
+        "task_index": "torch.int64[]",
+        "observation.state_is_pad": "torch.bool[2]",
+        "observation.environment_state_is_pad": "torch.bool[2]",
+        "action_is_pad": "torch.bool[16]",
+        "task": "str"
+      },
+      "items_with_padding": {
+        "observation.state_is_pad": 215,
+        "observation.environment_state_is_pad": 215,
+        "action_is_pad": 3225
+      },
+      "identical": true,
+      "proof_run": "run_1"
+    },
+    "act:tactile_notouch": {
+      "dataset_root": "data/lerobot/tactile_notouch",
+      "dataset_sha256": "88d3a9af336b4b4d8e909c27c2de4f1e7305c9ccea60f2e1aa2dd515df1c336d",
+      "rows": 17014,
+      "train_episodes": 215,
+      "delta_indices": {
+        "action": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ]
+      },
+      "items_checked": 17014,
+      "items_identical": true,
+      "first_difference": null,
+      "getitems_identical": true,
+      "getitems_first_difference": null,
+      "dataloader_epoch": {
+        "num_workers_0": {
+          "batches_compared": 266,
+          "identical": true,
+          "first_difference": null
+        },
+        "num_workers_2": {
+          "batches_compared": 266,
+          "identical": true,
+          "first_difference": null
+        }
+      },
+      "item_dtypes_shapes": {
+        "observation.state": "torch.float32[4]",
+        "observation.environment_state": "torch.float32[2]",
+        "action": "torch.float32[20, 3]",
+        "timestamp": "torch.float32[]",
+        "frame_index": "torch.int64[]",
+        "episode_index": "torch.int64[]",
+        "index": "torch.int64[]",
+        "task_index": "torch.int64[]",
+        "action_is_pad": "torch.bool[20]",
+        "task": "str"
+      },
+      "items_with_padding": {
+        "action_is_pad": 4085
+      },
+      "identical": true,
+      "proof_run": "run_1"
+    },
+    "diffusion:tactile_notouch": {
+      "dataset_root": "data/lerobot/tactile_notouch",
+      "dataset_sha256": "88d3a9af336b4b4d8e909c27c2de4f1e7305c9ccea60f2e1aa2dd515df1c336d",
+      "rows": 17014,
+      "train_episodes": 215,
+      "delta_indices": {
+        "observation.state": [
+          -1,
+          0
+        ],
+        "observation.environment_state": [
+          -1,
+          0
+        ],
+        "action": [
+          -1,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "items_checked": 17014,
+      "items_identical": true,
+      "first_difference": null,
+      "getitems_identical": true,
+      "getitems_first_difference": null,
+      "dataloader_epoch": {
+        "num_workers_0": {
+          "batches_compared": 243,
+          "identical": true,
+          "first_difference": null
+        },
+        "num_workers_2": {
+          "batches_compared": 243,
+          "identical": true,
+          "first_difference": null
+        }
+      },
+      "item_dtypes_shapes": {
+        "observation.state": "torch.float32[2, 4]",
+        "observation.environment_state": "torch.float32[2, 2]",
+        "action": "torch.float32[16, 3]",
+        "timestamp": "torch.float32[]",
+        "frame_index": "torch.int64[]",
+        "episode_index": "torch.int64[]",
+        "index": "torch.int64[]",
+        "task_index": "torch.int64[]",
+        "observation.state_is_pad": "torch.bool[2]",
+        "observation.environment_state_is_pad": "torch.bool[2]",
+        "action_is_pad": "torch.bool[16]",
+        "task": "str"
+      },
+      "items_with_padding": {
+        "observation.state_is_pad": 215,
+        "observation.environment_state_is_pad": 215,
+        "action_is_pad": 3225
+      },
+      "identical": true,
+      "proof_run": "run_1"
+    }
+  },
+  "lerobot_version": "0.7.0",
+  "torch_version": "2.15.0+cpu",
+  "c_speed": {
+    "act:_synth_touch": {
+      "dataset_root": "data/lerobot/_synth_touch",
+      "rows": 2684,
+      "batch_size": 64,
+      "torch_threads": 2,
+      "preload_s": 0.216,
+      "fast_bytes": 450912,
+      "cpu": "x86_64",
+      "note": "no model; steady-state rate excludes the first batch of each epoch (iterator/worker start, listed in epoch_start_s); WSL2 on the dev laptop",
+      "lerobot_nw0": {
+        "batches_timed": 200,
+        "seconds": 6.4855,
+        "batches_per_s": 30.84,
+        "ms_per_batch": 32.427,
+        "us_per_item": 506.68,
+        "epoch_start_s": [
+          0.035,
+          0.034,
+          0.031,
+          0.038,
+          0.021
+        ]
+      },
+      "fast_nw0": {
+        "batches_timed": 200,
+        "seconds": 0.7031,
+        "batches_per_s": 284.46,
+        "ms_per_batch": 3.515,
+        "us_per_item": 54.93,
+        "epoch_start_s": [
+          0.021,
+          0.002,
+          0.01,
+          0.004,
+          0.002
+        ]
+      },
+      "speedup_nw0": 9.2,
+      "lerobot_nw2": {
+        "batches_timed": 200,
+        "seconds": 9.3486,
+        "batches_per_s": 21.39,
+        "ms_per_batch": 46.743,
+        "us_per_item": 730.36,
+        "epoch_start_s": [
+          12.281,
+          0.19,
+          0.112,
+          0.042,
+          0.067
+        ]
+      },
+      "fast_nw2": {
+        "batches_timed": 200,
+        "seconds": 6.7047,
+        "batches_per_s": 29.83,
+        "ms_per_batch": 33.523,
+        "us_per_item": 523.8,
+        "epoch_start_s": [
+          9.386,
+          0.045,
+          0.049,
+          0.062,
+          0.049
+        ]
+      },
+      "speedup_nw2": 1.4,
+      "proof_run": "run_1"
+    },
+    "diffusion:_synth_touch": {
+      "dataset_root": "data/lerobot/_synth_touch",
+      "rows": 2684,
+      "batch_size": 64,
+      "torch_threads": 2,
+      "preload_s": 0.244,
+      "fast_bytes": 450912,
+      "cpu": "x86_64",
+      "note": "no model; steady-state rate excludes the first batch of each epoch (iterator/worker start, listed in epoch_start_s); WSL2 on the dev laptop",
+      "lerobot_nw0": {
+        "batches_timed": 200,
+        "seconds": 7.7637,
+        "batches_per_s": 25.76,
+        "ms_per_batch": 38.819,
+        "us_per_item": 606.54,
+        "epoch_start_s": [
+          0.042,
+          0.032,
+          0.022,
+          0.025,
+          0.042,
+          0.029
+        ]
+      },
+      "fast_nw0": {
+        "batches_timed": 200,
+        "seconds": 0.758,
+        "batches_per_s": 263.87,
+        "ms_per_batch": 3.79,
+        "us_per_item": 59.21,
+        "epoch_start_s": [
+          0.003,
+          0.003,
+          0.004,
+          0.005,
+          0.006,
+          0.004
+        ]
+      },
+      "speedup_nw0": 10.2,
+      "lerobot_nw2": {
+        "batches_timed": 200,
+        "seconds": 8.4857,
+        "batches_per_s": 23.57,
+        "ms_per_batch": 42.428,
+        "us_per_item": 662.94,
+        "epoch_start_s": [
+          10.728,
+          0.147,
+          0.088,
+          0.1,
+          0.251,
+          0.124
+        ]
+      },
+      "fast_nw2": {
+        "batches_timed": 200,
+        "seconds": 7.8353,
+        "batches_per_s": 25.53,
+        "ms_per_batch": 39.176,
+        "us_per_item": 612.13,
+        "epoch_start_s": [
+          9.047,
+          0.097,
+          0.07,
+          0.075,
+          0.049,
+          0.08
+        ]
+      },
+      "speedup_nw2": 1.1,
+      "proof_run": "run_1"
+    },
+    "act:tactile_touch": {
+      "dataset_root": "data/lerobot/tactile_touch",
+      "rows": 17014,
+      "batch_size": 64,
+      "torch_threads": 2,
+      "preload_s": 1.04,
+      "fast_bytes": 2858352,
+      "cpu": "x86_64",
+      "note": "no model; steady-state rate excludes the first batch of each epoch (iterator/worker start, listed in epoch_start_s); WSL2 on the dev laptop",
+      "lerobot_nw0": {
+        "batches_timed": 200,
+        "seconds": 3.5196,
+        "batches_per_s": 56.82,
+        "ms_per_batch": 17.598,
+        "us_per_item": 274.97,
+        "epoch_start_s": [
+          0.02
+        ]
+      },
+      "fast_nw0": {
+        "batches_timed": 200,
+        "seconds": 0.2864,
+        "batches_per_s": 698.32,
+        "ms_per_batch": 1.432,
+        "us_per_item": 22.37,
+        "epoch_start_s": [
+          0.002
+        ]
+      },
+      "speedup_nw0": 12.3,
+      "lerobot_nw2": {
+        "batches_timed": 200,
+        "seconds": 5.4265,
+        "batches_per_s": 36.86,
+        "ms_per_batch": 27.133,
+        "us_per_item": 423.95,
+        "epoch_start_s": [
+          4.715
+        ]
+      },
+      "fast_nw2": {
+        "batches_timed": 200,
+        "seconds": 2.728,
+        "batches_per_s": 73.31,
+        "ms_per_batch": 13.64,
+        "us_per_item": 213.12,
+        "epoch_start_s": [
+          3.974
+        ]
+      },
+      "speedup_nw2": 2.0,
+      "proof_run": "run_1"
+    },
+    "diffusion:tactile_touch": {
+      "dataset_root": "data/lerobot/tactile_touch",
+      "rows": 17014,
+      "batch_size": 64,
+      "torch_threads": 2,
+      "preload_s": 1.108,
+      "fast_bytes": 2858352,
+      "cpu": "x86_64",
+      "note": "no model; steady-state rate excludes the first batch of each epoch (iterator/worker start, listed in epoch_start_s); WSL2 on the dev laptop",
+      "lerobot_nw0": {
+        "batches_timed": 200,
+        "seconds": 4.2886,
+        "batches_per_s": 46.64,
+        "ms_per_batch": 21.443,
+        "us_per_item": 335.04,
+        "epoch_start_s": [
+          0.024
+        ]
+      },
+      "fast_nw0": {
+        "batches_timed": 200,
+        "seconds": 0.5689,
+        "batches_per_s": 351.55,
+        "ms_per_batch": 2.845,
+        "us_per_item": 44.45,
+        "epoch_start_s": [
+          0.002
+        ]
+      },
+      "speedup_nw0": 7.5,
+      "lerobot_nw2": {
+        "batches_timed": 200,
+        "seconds": 6.8431,
+        "batches_per_s": 29.23,
+        "ms_per_batch": 34.215,
+        "us_per_item": 534.61,
+        "epoch_start_s": [
+          4.403
+        ]
+      },
+      "fast_nw2": {
+        "batches_timed": 200,
+        "seconds": 2.9017,
+        "batches_per_s": 68.92,
+        "ms_per_batch": 14.509,
+        "us_per_item": 226.7,
+        "epoch_start_s": [
+          4.335
+        ]
+      },
+      "speedup_nw2": 2.4,
+      "proof_run": "run_1"
+    }
+  },
+  "b_loss": {
+    "act:_synth_touch": {
+      "dataset_root": "data/lerobot/_synth_touch",
+      "steps": 20,
+      "losses_bit_identical": true,
+      "loss_terms_identical": true,
+      "losses_ref": [
+        87.83633422851562,
+        72.69892120361328,
+        59.217376708984375,
+        49.39566421508789,
+        40.13387680053711,
+        30.13140869140625,
+        25.960023880004883,
+        21.000614166259766,
+        16.445335388183594,
+        14.202165603637695,
+        13.023567199707031,
+        10.777438163757324,
+        10.029687881469727,
+        9.115066528320312,
+        8.582265853881836,
+        7.746725082397461,
+        7.116535186767578,
+        6.865814208984375,
+        6.2414116859436035,
+        5.95330810546875
+      ],
+      "per_step_hex": [
+        {
+          "step": 1,
+          "ref": "0x1.5f58680000000p+6",
+          "fast": "0x1.5f58680000000p+6",
+          "equal": true
+        },
+        {
+          "step": 2,
+          "ref": "0x1.22cbb20000000p+6",
+          "fast": "0x1.22cbb20000000p+6",
+          "equal": true
+        },
+        {
+          "step": 3,
+          "ref": "0x1.d9bd300000000p+5",
+          "fast": "0x1.d9bd300000000p+5",
+          "equal": true
+        },
+        {
+          "step": 4,
+          "ref": "0x1.8b2a520000000p+5",
+          "fast": "0x1.8b2a520000000p+5",
+          "equal": true
+        },
+        {
+          "step": 5,
+          "ref": "0x1.41122e0000000p+5",
+          "fast": "0x1.41122e0000000p+5",
+          "equal": true
+        },
+        {
+          "step": 6,
+          "ref": "0x1.e21a400000000p+4",
+          "fast": "0x1.e21a400000000p+4",
+          "equal": true
+        },
+        {
+          "step": 7,
+          "ref": "0x1.9f5c420000000p+4",
+          "fast": "0x1.9f5c420000000p+4",
+          "equal": true
+        },
+        {
+          "step": 8,
+          "ref": "0x1.5002840000000p+4",
+          "fast": "0x1.5002840000000p+4",
+          "equal": true
+        },
+        {
+          "step": 9,
+          "ref": "0x1.0720180000000p+4",
+          "fast": "0x1.0720180000000p+4",
+          "equal": true
+        },
+        {
+          "step": 10,
+          "ref": "0x1.c678240000000p+3",
+          "fast": "0x1.c678240000000p+3",
+          "equal": true
+        },
+        {
+          "step": 11,
+          "ref": "0x1.a0c1100000000p+3",
+          "fast": "0x1.a0c1100000000p+3",
+          "equal": true
+        },
+        {
+          "step": 12,
+          "ref": "0x1.58e0c60000000p+3",
+          "fast": "0x1.58e0c60000000p+3",
+          "equal": true
+        },
+        {
+          "step": 13,
+          "ref": "0x1.40f3340000000p+3",
+          "fast": "0x1.40f3340000000p+3",
+          "equal": true
+        },
+        {
+          "step": 14,
+          "ref": "0x1.23aea00000000p+3",
+          "fast": "0x1.23aea00000000p+3",
+          "equal": true
+        },
+        {
+          "step": 15,
+          "ref": "0x1.12a1ec0000000p+3",
+          "fast": "0x1.12a1ec0000000p+3",
+          "equal": true
+        },
+        {
+          "step": 16,
+          "ref": "0x1.efca580000000p+2",
+          "fast": "0x1.efca580000000p+2",
+          "equal": true
+        },
+        {
+          "step": 17,
+          "ref": "0x1.c775500000000p+2",
+          "fast": "0x1.c775500000000p+2",
+          "equal": true
+        },
+        {
+          "step": 18,
+          "ref": "0x1.b769800000000p+2",
+          "fast": "0x1.b769800000000p+2",
+          "equal": true
+        },
+        {
+          "step": 19,
+          "ref": "0x1.8f734a0000000p+2",
+          "fast": "0x1.8f734a0000000p+2",
+          "equal": true
+        },
+        {
+          "step": 20,
+          "ref": "0x1.7d03000000000p+2",
+          "fast": "0x1.7d03000000000p+2",
+          "equal": true
+        }
+      ],
+      "final_weights_sha256_ref": "7d1d4440c8fa433b39a716bf9c3a677c21abf9e43a37c84ec07521de5a8922e4",
+      "final_weights_sha256_fast": "7d1d4440c8fa433b39a716bf9c3a677c21abf9e43a37c84ec07521de5a8922e4",
+      "final_weights_identical": true,
+      "path": "policies.train.main (in-process lerobot_train.main), CPU, num_workers 0; fast run with policies.fastdata.patched(lerobot_train)",
+      "proof_run": "run_1"
+    },
+    "diffusion:_synth_touch": {
+      "dataset_root": "data/lerobot/_synth_touch",
+      "steps": 20,
+      "losses_bit_identical": true,
+      "loss_terms_identical": true,
+      "losses_ref": [
+        1.127607822418213,
+        1.0489963293075562,
+        1.1054247617721558,
+        1.0659385919570923,
+        1.0873688459396362,
+        1.0688029527664185,
+        1.0591927766799927,
+        1.128477931022644,
+        1.123795986175537,
+        1.0279781818389893,
+        1.120895504951477,
+        1.1023178100585938,
+        1.0903881788253784,
+        1.0829060077667236,
+        1.147304654121399,
+        1.0800232887268066,
+        1.0980671644210815,
+        1.082558035850525,
+        1.0776435136795044,
+        1.1145578622817993
+      ],
+      "per_step_hex": [
+        {
+          "step": 1,
+          "ref": "0x1.20aae80000000p+0",
+          "fast": "0x1.20aae80000000p+0",
+          "equal": true
+        },
+        {
+          "step": 2,
+          "ref": "0x1.0c8b060000000p+0",
+          "fast": "0x1.0c8b060000000p+0",
+          "equal": true
+        },
+        {
+          "step": 3,
+          "ref": "0x1.1afd1e0000000p+0",
+          "fast": "0x1.1afd1e0000000p+0",
+          "equal": true
+        },
+        {
+          "step": 4,
+          "ref": "0x1.10e15a0000000p+0",
+          "fast": "0x1.10e15a0000000p+0",
+          "equal": true
+        },
+        {
+          "step": 5,
+          "ref": "0x1.165dce0000000p+0",
+          "fast": "0x1.165dce0000000p+0",
+          "equal": true
+        },
+        {
+          "step": 6,
+          "ref": "0x1.119d120000000p+0",
+          "fast": "0x1.119d120000000p+0",
+          "equal": true
+        },
+        {
+          "step": 7,
+          "ref": "0x1.0f27420000000p+0",
+          "fast": "0x1.0f27420000000p+0",
+          "equal": true
+        },
+        {
+          "step": 8,
+          "ref": "0x1.20e3ee0000000p+0",
+          "fast": "0x1.20e3ee0000000p+0",
+          "equal": true
+        },
+        {
+          "step": 9,
+          "ref": "0x1.1fb1180000000p+0",
+          "fast": "0x1.1fb1180000000p+0",
+          "equal": true
+        },
+        {
+          "step": 10,
+          "ref": "0x1.0729940000000p+0",
+          "fast": "0x1.0729940000000p+0",
+          "equal": true
+        },
+        {
+          "step": 11,
+          "ref": "0x1.1ef3020000000p+0",
+          "fast": "0x1.1ef3020000000p+0",
+          "equal": true
+        },
+        {
+          "step": 12,
+          "ref": "0x1.1a31800000000p+0",
+          "fast": "0x1.1a31800000000p+0",
+          "equal": true
+        },
+        {
+          "step": 13,
+          "ref": "0x1.1723ae0000000p+0",
+          "fast": "0x1.1723ae0000000p+0",
+          "equal": true
+        },
+        {
+          "step": 14,
+          "ref": "0x1.1539540000000p+0",
+          "fast": "0x1.1539540000000p+0",
+          "equal": true
+        },
+        {
+          "step": 15,
+          "ref": "0x1.25b5c20000000p+0",
+          "fast": "0x1.25b5c20000000p+0",
+          "equal": true
+        },
+        {
+          "step": 16,
+          "ref": "0x1.147c680000000p+0",
+          "fast": "0x1.147c680000000p+0",
+          "equal": true
+        },
+        {
+          "step": 17,
+          "ref": "0x1.191aee0000000p+0",
+          "fast": "0x1.191aee0000000p+0",
+          "equal": true
+        },
+        {
+          "step": 18,
+          "ref": "0x1.1522860000000p+0",
+          "fast": "0x1.1522860000000p+0",
+          "equal": true
+        },
+        {
+          "step": 19,
+          "ref": "0x1.13e0720000000p+0",
+          "fast": "0x1.13e0720000000p+0",
+          "equal": true
+        },
+        {
+          "step": 20,
+          "ref": "0x1.1d53aa0000000p+0",
+          "fast": "0x1.1d53aa0000000p+0",
+          "equal": true
+        }
+      ],
+      "final_weights_sha256_ref": "386928a3cc925db4e19351f40ab981c47fcebfc0b2aec6ab709ea3cba89f24f8",
+      "final_weights_sha256_fast": "386928a3cc925db4e19351f40ab981c47fcebfc0b2aec6ab709ea3cba89f24f8",
+      "final_weights_identical": true,
+      "path": "policies.train.main (in-process lerobot_train.main), CPU, num_workers 0; fast run with policies.fastdata.patched(lerobot_train)",
+      "proof_run": "run_1"
+    },
+    "act:tactile_touch": {
+      "dataset_root": "data/lerobot/tactile_touch",
+      "steps": 20,
+      "losses_bit_identical": true,
+      "loss_terms_identical": true,
+      "losses_ref": [
+        85.9015121459961,
+        70.59803009033203,
+        56.927303314208984,
+        46.04548263549805,
+        38.044185638427734,
+        29.847393035888672,
+        24.023643493652344,
+        18.894790649414062,
+        14.878158569335938,
+        12.654327392578125,
+        11.209101676940918,
+        9.900887489318848,
+        9.525944709777832,
+        8.376853942871094,
+        8.038330078125,
+        7.041482448577881,
+        6.836921691894531,
+        7.290682315826416,
+        5.685708045959473,
+        5.437483787536621
+      ],
+      "per_step_hex": [
+        {
+          "step": 1,
+          "ref": "0x1.579b260000000p+6",
+          "fast": "0x1.579b260000000p+6",
+          "equal": true
+        },
+        {
+          "step": 2,
+          "ref": "0x1.1a64620000000p+6",
+          "fast": "0x1.1a64620000000p+6",
+          "equal": true
+        },
+        {
+          "step": 3,
+          "ref": "0x1.c76b1e0000000p+5",
+          "fast": "0x1.c76b1e0000000p+5",
+          "equal": true
+        },
+        {
+          "step": 4,
+          "ref": "0x1.705d260000000p+5",
+          "fast": "0x1.705d260000000p+5",
+          "equal": true
+        },
+        {
+          "step": 5,
+          "ref": "0x1.305a7e0000000p+5",
+          "fast": "0x1.305a7e0000000p+5",
+          "equal": true
+        },
+        {
+          "step": 6,
+          "ref": "0x1.dd8eec0000000p+4",
+          "fast": "0x1.dd8eec0000000p+4",
+          "equal": true
+        },
+        {
+          "step": 7,
+          "ref": "0x1.8060d80000000p+4",
+          "fast": "0x1.8060d80000000p+4",
+          "equal": true
+        },
+        {
+          "step": 8,
+          "ref": "0x1.2e51100000000p+4",
+          "fast": "0x1.2e51100000000p+4",
+          "equal": true
+        },
+        {
+          "step": 9,
+          "ref": "0x1.dc19e00000000p+3",
+          "fast": "0x1.dc19e00000000p+3",
+          "equal": true
+        },
+        {
+          "step": 10,
+          "ref": "0x1.94f0400000000p+3",
+          "fast": "0x1.94f0400000000p+3",
+          "equal": true
+        },
+        {
+          "step": 11,
+          "ref": "0x1.66b0f60000000p+3",
+          "fast": "0x1.66b0f60000000p+3",
+          "equal": true
+        },
+        {
+          "step": 12,
+          "ref": "0x1.3cd4120000000p+3",
+          "fast": "0x1.3cd4120000000p+3",
+          "equal": true
+        },
+        {
+          "step": 13,
+          "ref": "0x1.30d48a0000000p+3",
+          "fast": "0x1.30d48a0000000p+3",
+          "equal": true
+        },
+        {
+          "step": 14,
+          "ref": "0x1.0c0f300000000p+3",
+          "fast": "0x1.0c0f300000000p+3",
+          "equal": true
+        },
+        {
+          "step": 15,
+          "ref": "0x1.013a000000000p+3",
+          "fast": "0x1.013a000000000p+3",
+          "equal": true
+        },
+        {
+          "step": 16,
+          "ref": "0x1.c2a7a60000000p+2",
+          "fast": "0x1.c2a7a60000000p+2",
+          "equal": true
+        },
+        {
+          "step": 17,
+          "ref": "0x1.b590200000000p+2",
+          "fast": "0x1.b590200000000p+2",
+          "equal": true
+        },
+        {
+          "step": 18,
+          "ref": "0x1.d29a8a0000000p+2",
+          "fast": "0x1.d29a8a0000000p+2",
+          "equal": true
+        },
+        {
+          "step": 19,
+          "ref": "0x1.6be2a40000000p+2",
+          "fast": "0x1.6be2a40000000p+2",
+          "equal": true
+        },
+        {
+          "step": 20,
+          "ref": "0x1.5bffbc0000000p+2",
+          "fast": "0x1.5bffbc0000000p+2",
+          "equal": true
+        }
+      ],
+      "final_weights_sha256_ref": "af54308c0c7ec7a182e1d35b0ed79ea634dafab445a88b972ea52f9ef1e93dd9",
+      "final_weights_sha256_fast": "af54308c0c7ec7a182e1d35b0ed79ea634dafab445a88b972ea52f9ef1e93dd9",
+      "final_weights_identical": true,
+      "path": "policies.train.main (in-process lerobot_train.main), CPU, num_workers 0; fast run with policies.fastdata.patched(lerobot_train)",
+      "proof_run": "run_1"
+    },
+    "diffusion:tactile_touch": {
+      "dataset_root": "data/lerobot/tactile_touch",
+      "steps": 20,
+      "losses_bit_identical": true,
+      "loss_terms_identical": true,
+      "losses_ref": [
+        1.1016945838928223,
+        1.0567115545272827,
+        1.0935860872268677,
+        1.0466352701187134,
+        1.089452862739563,
+        1.0700615644454956,
+        1.0708513259887695,
+        1.1311696767807007,
+        1.0925705432891846,
+        1.0371346473693848,
+        1.105157732963562,
+        1.0839214324951172,
+        1.0672976970672607,
+        1.0743062496185303,
+        1.1253330707550049,
+        1.0914267301559448,
+        1.0946934223175049,
+        1.085511326789856,
+        1.1154626607894897,
+        1.0995503664016724
+      ],
+      "per_step_hex": [
+        {
+          "step": 1,
+          "ref": "0x1.1a08a80000000p+0",
+          "fast": "0x1.1a08a80000000p+0",
+          "equal": true
+        },
+        {
+          "step": 2,
+          "ref": "0x1.0e84a60000000p+0",
+          "fast": "0x1.0e84a60000000p+0",
+          "equal": true
+        },
+        {
+          "step": 3,
+          "ref": "0x1.17f5420000000p+0",
+          "fast": "0x1.17f5420000000p+0",
+          "equal": true
+        },
+        {
+          "step": 4,
+          "ref": "0x1.0bf04a0000000p+0",
+          "fast": "0x1.0bf04a0000000p+0",
+          "equal": true
+        },
+        {
+          "step": 5,
+          "ref": "0x1.16e6620000000p+0",
+          "fast": "0x1.16e6620000000p+0",
+          "equal": true
+        },
+        {
+          "step": 6,
+          "ref": "0x1.11ef8e0000000p+0",
+          "fast": "0x1.11ef8e0000000p+0",
+          "equal": true
+        },
+        {
+          "step": 7,
+          "ref": "0x1.1223500000000p+0",
+          "fast": "0x1.1223500000000p+0",
+          "equal": true
+        },
+        {
+          "step": 8,
+          "ref": "0x1.2194560000000p+0",
+          "fast": "0x1.2194560000000p+0",
+          "equal": true
+        },
+        {
+          "step": 9,
+          "ref": "0x1.17b2b40000000p+0",
+          "fast": "0x1.17b2b40000000p+0",
+          "equal": true
+        },
+        {
+          "step": 10,
+          "ref": "0x1.0981a80000000p+0",
+          "fast": "0x1.0981a80000000p+0",
+          "equal": true
+        },
+        {
+          "step": 11,
+          "ref": "0x1.1aeb9e0000000p+0",
+          "fast": "0x1.1aeb9e0000000p+0",
+          "equal": true
+        },
+        {
+          "step": 12,
+          "ref": "0x1.157be00000000p+0",
+          "fast": "0x1.157be00000000p+0",
+          "equal": true
+        },
+        {
+          "step": 13,
+          "ref": "0x1.113a6c0000000p+0",
+          "fast": "0x1.113a6c0000000p+0",
+          "equal": true
+        },
+        {
+          "step": 14,
+          "ref": "0x1.1305bc0000000p+0",
+          "fast": "0x1.1305bc0000000p+0",
+          "equal": true
+        },
+        {
+          "step": 15,
+          "ref": "0x1.2015d40000000p+0",
+          "fast": "0x1.2015d40000000p+0",
+          "equal": true
+        },
+        {
+          "step": 16,
+          "ref": "0x1.1767be0000000p+0",
+          "fast": "0x1.1767be0000000p+0",
+          "equal": true
+        },
+        {
+          "step": 17,
+          "ref": "0x1.183dd40000000p+0",
+          "fast": "0x1.183dd40000000p+0",
+          "equal": true
+        },
+        {
+          "step": 18,
+          "ref": "0x1.15e4120000000p+0",
+          "fast": "0x1.15e4120000000p+0",
+          "equal": true
+        },
+        {
+          "step": 19,
+          "ref": "0x1.1d8ef60000000p+0",
+          "fast": "0x1.1d8ef60000000p+0",
+          "equal": true
+        },
+        {
+          "step": 20,
+          "ref": "0x1.197c220000000p+0",
+          "fast": "0x1.197c220000000p+0",
+          "equal": true
+        }
+      ],
+      "final_weights_sha256_ref": "e8455c1dfa8e2aeea3f7e22bb6ed549bbae670d46bdd0c8e0d86d674a0a83d29",
+      "final_weights_sha256_fast": "e8455c1dfa8e2aeea3f7e22bb6ed549bbae670d46bdd0c8e0d86d674a0a83d29",
+      "final_weights_identical": true,
+      "path": "policies.train.main (in-process lerobot_train.main), CPU, num_workers 0; fast run with policies.fastdata.patched(lerobot_train)",
+      "proof_run": "run_1"
+    },
+    "act:tactile_notouch": {
+      "dataset_root": "data/lerobot/tactile_notouch",
+      "steps": 20,
+      "losses_bit_identical": true,
+      "loss_terms_identical": true,
+      "losses_ref": [
+        85.8387451171875,
+        70.77388000488281,
+        57.69572448730469,
+        45.9231071472168,
+        37.82162094116211,
+        29.900033950805664,
+        23.71405792236328,
+        19.071033477783203,
+        14.95738410949707,
+        12.942352294921875,
+        10.88022232055664,
+        10.150083541870117,
+        9.095977783203125,
+        8.483890533447266,
+        8.29244327545166,
+        7.274231910705566,
+        6.993051528930664,
+        7.338774681091309,
+        5.717442512512207,
+        5.487180233001709
+      ],
+      "per_step_hex": [
+        {
+          "step": 1,
+          "ref": "0x1.575ae00000000p+6",
+          "fast": "0x1.575ae00000000p+6",
+          "equal": true
+        },
+        {
+          "step": 2,
+          "ref": "0x1.1b18740000000p+6",
+          "fast": "0x1.1b18740000000p+6",
+          "equal": true
+        },
+        {
+          "step": 3,
+          "ref": "0x1.cd90d80000000p+5",
+          "fast": "0x1.cd90d80000000p+5",
+          "equal": true
+        },
+        {
+          "step": 4,
+          "ref": "0x1.6f62860000000p+5",
+          "fast": "0x1.6f62860000000p+5",
+          "equal": true
+        },
+        {
+          "step": 5,
+          "ref": "0x1.2e92ae0000000p+5",
+          "fast": "0x1.2e92ae0000000p+5",
+          "equal": true
+        },
+        {
+          "step": 6,
+          "ref": "0x1.de668a0000000p+4",
+          "fast": "0x1.de668a0000000p+4",
+          "equal": true
+        },
+        {
+          "step": 7,
+          "ref": "0x1.7b6cc80000000p+4",
+          "fast": "0x1.7b6cc80000000p+4",
+          "equal": true
+        },
+        {
+          "step": 8,
+          "ref": "0x1.3122f40000000p+4",
+          "fast": "0x1.3122f40000000p+4",
+          "equal": true
+        },
+        {
+          "step": 9,
+          "ref": "0x1.dea2e40000000p+3",
+          "fast": "0x1.dea2e40000000p+3",
+          "equal": true
+        },
+        {
+          "step": 10,
+          "ref": "0x1.9e27c00000000p+3",
+          "fast": "0x1.9e27c00000000p+3",
+          "equal": true
+        },
+        {
+          "step": 11,
+          "ref": "0x1.5c2ac80000000p+3",
+          "fast": "0x1.5c2ac80000000p+3",
+          "equal": true
+        },
+        {
+          "step": 12,
+          "ref": "0x1.44cd7c0000000p+3",
+          "fast": "0x1.44cd7c0000000p+3",
+          "equal": true
+        },
+        {
+          "step": 13,
+          "ref": "0x1.2312400000000p+3",
+          "fast": "0x1.2312400000000p+3",
+          "equal": true
+        },
+        {
+          "step": 14,
+          "ref": "0x1.0f7c080000000p+3",
+          "fast": "0x1.0f7c080000000p+3",
+          "equal": true
+        },
+        {
+          "step": 15,
+          "ref": "0x1.095bb20000000p+3",
+          "fast": "0x1.095bb20000000p+3",
+          "equal": true
+        },
+        {
+          "step": 16,
+          "ref": "0x1.d18d040000000p+2",
+          "fast": "0x1.d18d040000000p+2",
+          "equal": true
+        },
+        {
+          "step": 17,
+          "ref": "0x1.bf8e280000000p+2",
+          "fast": "0x1.bf8e280000000p+2",
+          "equal": true
+        },
+        {
+          "step": 18,
+          "ref": "0x1.d5ae7c0000000p+2",
+          "fast": "0x1.d5ae7c0000000p+2",
+          "equal": true
+        },
+        {
+          "step": 19,
+          "ref": "0x1.6dea940000000p+2",
+          "fast": "0x1.6dea940000000p+2",
+          "equal": true
+        },
+        {
+          "step": 20,
+          "ref": "0x1.5f2df60000000p+2",
+          "fast": "0x1.5f2df60000000p+2",
+          "equal": true
+        }
+      ],
+      "final_weights_sha256_ref": "875fee3496acfe8cf4659b71df37bdcc8f50f2450c5ac774088f4e45c3933d28",
+      "final_weights_sha256_fast": "875fee3496acfe8cf4659b71df37bdcc8f50f2450c5ac774088f4e45c3933d28",
+      "final_weights_identical": true,
+      "path": "policies.train.main (in-process lerobot_train.main), CPU, num_workers 0; fast run with policies.fastdata.patched(lerobot_train)",
+      "proof_run": "run_2"
+    },
+    "diffusion:tactile_notouch": {
+      "dataset_root": "data/lerobot/tactile_notouch",
+      "steps": 20,
+      "losses_bit_identical": true,
+      "loss_terms_identical": true,
+      "losses_ref": [
+        1.2047154903411865,
+        1.1923149824142456,
+        1.170425534248352,
+        1.2174805402755737,
+        1.278509259223938,
+        1.1828722953796387,
+        1.2100235223770142,
+        1.157577395439148,
+        1.2100306749343872,
+        1.1751680374145508,
+        1.1788829565048218,
+        1.203035593032837,
+        1.2627705335617065,
+        1.2967644929885864,
+        1.1722437143325806,
+        1.1447309255599976,
+        1.1796486377716064,
+        1.1843560934066772,
+        1.146404504776001,
+        1.2053145170211792
+      ],
+      "per_step_hex": [
+        {
+          "step": 1,
+          "ref": "0x1.34683c0000000p+0",
+          "fast": "0x1.34683c0000000p+0",
+          "equal": true
+        },
+        {
+          "step": 2,
+          "ref": "0x1.313b8e0000000p+0",
+          "fast": "0x1.313b8e0000000p+0",
+          "equal": true
+        },
+        {
+          "step": 3,
+          "ref": "0x1.2ba1020000000p+0",
+          "fast": "0x1.2ba1020000000p+0",
+          "equal": true
+        },
+        {
+          "step": 4,
+          "ref": "0x1.37acce0000000p+0",
+          "fast": "0x1.37acce0000000p+0",
+          "equal": true
+        },
+        {
+          "step": 5,
+          "ref": "0x1.474c620000000p+0",
+          "fast": "0x1.474c620000000p+0",
+          "equal": true
+        },
+        {
+          "step": 6,
+          "ref": "0x1.2ed0b80000000p+0",
+          "fast": "0x1.2ed0b80000000p+0",
+          "equal": true
+        },
+        {
+          "step": 7,
+          "ref": "0x1.35c41a0000000p+0",
+          "fast": "0x1.35c41a0000000p+0",
+          "equal": true
+        },
+        {
+          "step": 8,
+          "ref": "0x1.2856fe0000000p+0",
+          "fast": "0x1.2856fe0000000p+0",
+          "equal": true
+        },
+        {
+          "step": 9,
+          "ref": "0x1.35c4920000000p+0",
+          "fast": "0x1.35c4920000000p+0",
+          "equal": true
+        },
+        {
+          "step": 10,
+          "ref": "0x1.2cd7d00000000p+0",
+          "fast": "0x1.2cd7d00000000p+0",
+          "equal": true
+        },
+        {
+          "step": 11,
+          "ref": "0x1.2dcb460000000p+0",
+          "fast": "0x1.2dcb460000000p+0",
+          "equal": true
+        },
+        {
+          "step": 12,
+          "ref": "0x1.33fa240000000p+0",
+          "fast": "0x1.33fa240000000p+0",
+          "equal": true
+        },
+        {
+          "step": 13,
+          "ref": "0x1.4344ee0000000p+0",
+          "fast": "0x1.4344ee0000000p+0",
+          "equal": true
+        },
+        {
+          "step": 14,
+          "ref": "0x1.4bf8c20000000p+0",
+          "fast": "0x1.4bf8c20000000p+0",
+          "equal": true
+        },
+        {
+          "step": 15,
+          "ref": "0x1.2c182a0000000p+0",
+          "fast": "0x1.2c182a0000000p+0",
+          "equal": true
+        },
+        {
+          "step": 16,
+          "ref": "0x1.250d160000000p+0",
+          "fast": "0x1.250d160000000p+0",
+          "equal": true
+        },
+        {
+          "step": 17,
+          "ref": "0x1.2dfd740000000p+0",
+          "fast": "0x1.2dfd740000000p+0",
+          "equal": true
+        },
+        {
+          "step": 18,
+          "ref": "0x1.2f31f60000000p+0",
+          "fast": "0x1.2f31f60000000p+0",
+          "equal": true
+        },
+        {
+          "step": 19,
+          "ref": "0x1.257ac40000000p+0",
+          "fast": "0x1.257ac40000000p+0",
+          "equal": true
+        },
+        {
+          "step": 20,
+          "ref": "0x1.348f7e0000000p+0",
+          "fast": "0x1.348f7e0000000p+0",
+          "equal": true
+        }
+      ],
+      "final_weights_sha256_ref": "e6e5d14f669d786638b3f4baceba0b3e28c6312ee7568f68951485573e25988e",
+      "final_weights_sha256_fast": "e6e5d14f669d786638b3f4baceba0b3e28c6312ee7568f68951485573e25988e",
+      "final_weights_identical": true,
+      "path": "policies.train.main (in-process lerobot_train.main), CPU, num_workers 0; fast run with policies.fastdata.patched(lerobot_train)",
+      "proof_run": "run_2"
+    }
+  },
+  "datasets": {
+    "_synth_touch": {
+      "dataset_sha256_in_proof": "a6c23d2a4e2f07fffe872e59acb8b570a5d1bd29763123c519fed3c806c6c3fe",
+      "dataset_sha256_now": "a6c23d2a4e2f07fffe872e59acb8b570a5d1bd29763123c519fed3c806c6c3fe",
+      "dataset_sha256_matches": true
+    },
+    "_synth_notouch": {
+      "dataset_sha256_in_proof": "f5c09f7ea36ad9c0e41a4071b7a9d9e2dc4e9d278f4135ac8484a06b01a105f1",
+      "dataset_sha256_now": "f5c09f7ea36ad9c0e41a4071b7a9d9e2dc4e9d278f4135ac8484a06b01a105f1",
+      "dataset_sha256_matches": true
+    },
+    "tactile_touch": {
+      "dataset_sha256_in_proof": "11f6082537122382e991f595e1633e255af76f4fb2579f537e9a156522863523",
+      "dataset_sha256_now": "11f6082537122382e991f595e1633e255af76f4fb2579f537e9a156522863523",
+      "dataset_sha256_matches": true,
+      "manifest_folder_sha256": "46e834187444052ad493d8c7c1ac95ddb536c522b53ec814771a1bdc583d203a",
+      "folder_sha256_now": "46e834187444052ad493d8c7c1ac95ddb536c522b53ec814771a1bdc583d203a",
+      "folder_sha256_matches_manifest": true
+    },
+    "tactile_notouch": {
+      "dataset_sha256_in_proof": "88d3a9af336b4b4d8e909c27c2de4f1e7305c9ccea60f2e1aa2dd515df1c336d",
+      "dataset_sha256_now": "88d3a9af336b4b4d8e909c27c2de4f1e7305c9ccea60f2e1aa2dd515df1c336d",
+      "dataset_sha256_matches": true,
+      "manifest_folder_sha256": "444d7f7ce49d6cddc2764435b9efc8a23ce113ded5d563e17e10ba8bd0375dda",
+      "folder_sha256_now": "444d7f7ce49d6cddc2764435b9efc8a23ce113ded5d563e17e10ba8bd0375dda",
+      "folder_sha256_matches_manifest": true
+    }
+  },
+  "summary": {
+    "items_identical_all": true,
+    "items_checked_real": {
+      "act:tactile_touch": 17014,
+      "diffusion:tactile_touch": 17014,
+      "act:tactile_notouch": 17014,
+      "diffusion:tactile_notouch": 17014
+    },
+    "losses_bit_identical_all": true,
+    "final_weights_identical_all": true,
+    "loss_proof_real_datasets": [
+      "act:tactile_notouch",
+      "act:tactile_touch",
+      "diffusion:tactile_notouch",
+      "diffusion:tactile_touch"
+    ],
+    "real_dataset_hashes_match": true
+  },
+  "provenance": {
+    "contract": "docs/PROTOCOL.md \u00a710.27 (item identity on the real datasets for both policies' sampling windows; 20 CPU steps with and without the fast path give bit-identical losses)",
+    "code": "policies/fastdata/proof.py (subcommands items, speed, loss-one, loss-compare); policies/train.py",
+    "runs": {
+      "run_1": {
+        "finished": "2026-12-13T14:05:21-0500",
+        "host": "local machine",
+        "sections": "a_items (all 8 entries), c_speed (all 4), b_loss for _synth_touch and tactile_touch",
+        "commands": [
+          "python -m policies.fastdata.proof items --dataset_root data/lerobot/<dataset>   (each of _synth_touch, _synth_notouch, tactile_touch, tactile_notouch; both policies per call)",
+          "python -m policies.fastdata.proof speed --dataset_root data/lerobot/<dataset>   (_synth_touch, tactile_touch)",
+          "for P in act diffusion: python -m policies.fastdata.proof loss-one --policy $P --dataset_root data/lerobot/<dataset> --run_name <ref>; the same with --fast --run_name <fast>; python -m policies.fastdata.proof loss-compare --policy $P --dataset_root data/lerobot/<dataset> --run_ref <ref> --run_fast <fast>   (_synth_touch, tactile_touch)"
+        ],
+        "source_file_sha256": "43fccdfcc93c1c9f495d88b475078f5f0f6ee95dc75bd3907c1f1976b51dbb32"
+      },
+      "run_2": {
+        "finished": "2026-12-13T14:15:02-0500",
+        "host": "local machine",
+        "sections": "b_loss for tactile_notouch (ACT and Diffusion), added so that the loss proof covers both real datasets",
+        "commands": [
+          "for P in act diffusion: the same loss-one (reference, then --fast) and loss-compare commands with --dataset_root data/lerobot/tactile_notouch"
+        ],
+        "source_file_sha256": "16c6b43d39ad7213850218501e5d10b93495e6619155570e9a9818f9c28d0844"
+      }
+    },
+    "merge": {
+      "merged": "2026-12-13T14:19:06-0500",
+      "how": "the two proof files were combined without changing any value: run_1 as the base, run_2's b_loss entries added, each entry tagged with proof_run, the top-level updated/host replaced by provenance.runs; the datasets block hashes the dataset folders again at merge time (dataset_sha256 = policies.fastdata.proof.dataset_sha; folder_sha256 = data.build_datasets.folder_sha256, compared with data/manifest.json)"
+    }
+  }
+}

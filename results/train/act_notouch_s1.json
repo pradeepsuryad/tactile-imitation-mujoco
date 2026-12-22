@@ -1,0 +1,145 @@
+{
+  "run": "act_notouch_s1",
+  "policy": "act",
+  "obs": "notouch",
+  "seed": 1,
+  "steps": 100000,
+  "wall_s": 4484.193802846,
+  "final_train_loss": 0.3045611214637756,
+  "val_loss": 0.32719316913021934,
+  "framework": "lerobot-0.7.0",
+  "device": "cuda",
+  "gpu_name": "NVIDIA L4",
+  "torch_version": "2.14.1+cu130",
+  "cuda_version": "13.0",
+  "cudnn_version": 92900,
+  "lerobot_version": "0.7.0",
+  "n_resumes": 0,
+  "sessions": [
+    {
+      "resumed": false,
+      "device": "cuda",
+      "fast_data": true,
+      "steps_done": 100000,
+      "wall_s": 4470.412708384
+    }
+  ],
+  "steps_this_session": 100000,
+  "save_every": 10000,
+  "num_workers": 0,
+  "fast_data": true,
+  "fast_data_proof": "results/proofs/fastdata_proof.json",
+  "fast_data_info": {
+    "train": {
+      "rows": 17014,
+      "bytes": 1225008,
+      "preload_s": 1.504,
+      "delta_keys": [
+        "action"
+      ]
+    }
+  },
+  "determinism": {
+    "requested": {
+      "CUBLAS_WORKSPACE_CONFIG": {
+        "value": ":4096:8",
+        "ok": true,
+        "cuda_initialised_before": false
+      },
+      "use_deterministic_algorithms": {
+        "value": {
+          "enabled": true,
+          "warn_only": false
+        },
+        "ok": true
+      },
+      "cudnn.deterministic": {
+        "value": true,
+        "ok": true
+      },
+      "cudnn.benchmark": {
+        "value": false,
+        "ok": true
+      },
+      "cuda.matmul.allow_tf32": {
+        "value": false,
+        "ok": true
+      },
+      "cudnn.allow_tf32": {
+        "value": false,
+        "ok": true
+      }
+    },
+    "after_training": {
+      "deterministic_algorithms_enabled": true,
+      "deterministic_algorithms_warn_only": false,
+      "cudnn.deterministic": true,
+      "cudnn.benchmark": false,
+      "cuda.matmul.allow_tf32": false,
+      "cudnn.allow_tf32": false,
+      "CUBLAS_WORKSPACE_CONFIG": ":4096:8"
+    }
+  },
+  "train_wall_s_all_sessions": 4470.412708384,
+  "final_train_loss_window_steps": 50,
+  "final_train_loss_terms": {
+    "kld_loss": 1.6840361058712006e-06,
+    "l1_loss": 0.3045442807674408
+  },
+  "last_step_train_loss": 0.28129494190216064,
+  "steps_per_s": 22.39234033569805,
+  "steps_per_s_warmup_skipped": 10,
+  "train_loop_s": 4466.227691377,
+  "startup_s": 16.244558442000198,
+  "post_train_s": 1.2830373939996207,
+  "threads": 2,
+  "torch_num_threads": 2,
+  "batch_size": 64,
+  "dataset_root": "data/lerobot/tactile_notouch",
+  "dataset_folder_check": {
+    "checked": true,
+    "manifest": "data/manifest.json",
+    "folder_sha256": "444d7f7ce49d6cddc2764435b9efc8a23ce113ded5d563e17e10ba8bd0375dda",
+    "result": "folder hash matches the manifest"
+  },
+  "n_train_episodes": 215,
+  "n_held_out_episodes": 24,
+  "n_held_out_frames": 2016,
+  "split_source": "data/lerobot/tactile_notouch/meta/split.json",
+  "degenerate_stat_channels": [],
+  "masked_stat_channels": {
+    "observation.state": [
+      3
+    ]
+  },
+  "smallest_input_std": {
+    "observation.state": {
+      "channel": 1,
+      "std": 0.00574734642516047
+    },
+    "observation.environment_state": {
+      "channel": 1,
+      "std": 0.006124436406419501
+    },
+    "action": {
+      "channel": 1,
+      "std": 0.0005494568180968569
+    }
+  },
+  "config_hash": "aa5961306beccdf8",
+  "policy_cli_args": [
+    "--policy.type=act",
+    "--policy.dim_model=128",
+    "--policy.n_heads=4",
+    "--policy.dim_feedforward=512",
+    "--policy.n_encoder_layers=2",
+    "--policy.n_decoder_layers=1",
+    "--policy.n_vae_encoder_layers=2",
+    "--policy.chunk_size=20",
+    "--policy.n_action_steps=10",
+    "--policy.use_vae=true",
+    "--policy.kl_weight=10.0",
+    "--policy.optimizer_lr=0.0001",
+    "--policy.normalization_mapping={\"VISUAL\":\"MEAN_STD\",\"STATE\":\"MEAN_STD\",\"ENV\":\"MEAN_STD\",\"ACTION\":\"MEAN_STD\"}"
+  ]
+}

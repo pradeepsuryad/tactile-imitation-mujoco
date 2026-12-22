@@ -1,0 +1,282 @@
+{
+  "generated_at": "2026-12-09T12:16:48-0500",
+  "quick": false,
+  "mujoco": "4.1.0",
+  "python": "3.12.3",
+  "geometry": {
+    "peg_radius_mm": 10.0,
+    "hole_side_mm": 21.0,
+    "clearance_mm": 0.5,
+    "hole_top_z_m": 0.1,
+    "peg_bottom_below_ee_m": 0.05
+  },
+  "contract": {
+    "obs_keys_shapes_dtypes_ok": true,
+    "action_clipped": true,
+    "moved_after_10_oversized_actions_m": [
+      0.04032215476036072,
+      -0.039872828871011734,
+      0.039915844798088074
+    ],
+    "truncated_at_max_steps": true,
+    "pass": true
+  },
+  "determinism": {
+    "n_steps": 50,
+    "identical_across_instances": true,
+    "identical_after_re_reset": true,
+    "different_seed_differs": true,
+    "contact_reached_in_rollout": true,
+    "pass": true
+  },
+  "throughput": {
+    "free_space_steps_per_s": [
+      467.74480034518035,
+      536.036514492897,
+      462.3096452363854
+    ],
+    "free_space_steps_per_s_min": 462.3096452363854,
+    "in_contact_steps_per_s": 381.0564904243008,
+    "reset_s": 0.019956483200007823,
+    "processes": 1,
+    "omp_num_threads": "2",
+    "note": "single process on a machine shared with other jobs; re-measure on an idle machine",
+    "pass": true
+  },
+  "taxel_response": {
+    "seed": 500,
+    "offset_mm": [
+      0.0,
+      3.0
+    ],
+    "descent_mm_per_step": 0.25,
+    "raw_taxel_baseline_n": [
+      0.0,
+      23.332457130689487,
+      0.0,
+      0.0,
+      23.3333440229636,
+      0.0,
+      0.0,
+      23.33423091595894,
+      0.0,
+      0.0,
+      23.334209536183725,
+      0.0,
+      0.0,
+      23.333322643236244,
+      0.0,
+      0.0,
+      23.33243575096782,
+      0.0
+    ],
+    "free_space": {
+      "max_abs_taxel_n": 0.0006867920164950192,
+      "wrist_force_n": 4.478845072597437e-10
+    },
+    "pressed": {
+      "max_abs_taxel_n": 12.379829406738281,
+      "max_force_n": 46.58135986328125,
+      "final_wrist_ft": [
+        -1.136470079421997,
+        -2.8931825160980225,
+        41.75926208496094,
+        -0.10525819659233093,
+        0.35081174969673157,
+        0.01290345098823309
+      ],
+      "final_taxels": [
+        0.0,
+        9.806440353393555,
+        0.0,
+        0.0,
+        -0.14687415957450867,
+        0.0,
+        0.0,
+        -10.015408515930176,
+        0.0,
+        0.0,
+        -9.780085563659668,
+        0.0,
+        0.0,
+        0.09005886316299438,
+        0.0,
+        0.0,
+        10.045869827270508,
+        0.0
+      ],
+      "contact_made": true,
+      "depth_m": -3.7090462360611642e-06
+    },
+    "pass": true
+  },
+  "contact_speed": [
+    {
+      "descent_mm_per_step": 0.25,
+      "peak_wrist_force_n": 47.20240168027432,
+      "final_force_n": 41.5956305054326,
+      "peg_dropped": false
+    },
+    {
+      "descent_mm_per_step": 0.5,
+      "peak_wrist_force_n": 55.23123251149529,
+      "final_force_n": 52.053998314427055,
+      "peg_dropped": false
+    },
+    {
+      "descent_mm_per_step": 1.0,
+      "peak_wrist_force_n": 80.00943390221741,
+      "final_force_n": 65.53695522858403,
+      "peg_dropped": false
+    },
+    {
+      "descent_mm_per_step": 2.0,
+      "peak_wrist_force_n": 199.671012730106,
+      "final_force_n": 39.975388488094275,
+      "peg_dropped": true
+    }
+  ],
+  "insertion": {
+    "seeds": "1000..1049",
+    "descent_mm_per_step": 1.0,
+    "oracle_xy": {
+      "n": 50,
+      "n_success": 50,
+      "success_rate": 1.0,
+      "n_peg_dropped": 0,
+      "median_steps": 57.0,
+      "mean_peak_wrist_force_n": 1.2025384144452005,
+      "max_peak_wrist_force_n": 1.6207508919368714,
+      "max_depth_mm": 15.095358787645342,
+      "min_depth_mm": 15.092849536710585
+    },
+    "offset_3mm_random_direction": {
+      "n": 50,
+      "n_success": 0,
+      "success_rate": 0.0,
+      "n_peg_dropped": 0,
+      "median_steps": 150.0,
+      "mean_peak_wrist_force_n": 65.05987362294114,
+      "max_peak_wrist_force_n": 75.40891881171774,
+      "max_depth_mm": 0.14202633168380885,
+      "min_depth_mm": -0.09761246853402794
+    },
+    "pass": true
+  },
+  "lateral_load": [
+    {
+      "direction": "+x",
+      "force_n": 20.0,
+      "max_slip_mm": 0.15540005316431701,
+      "residual_slip_mm": 0.008557859218678498,
+      "peg_dropped": false,
+      "wrist_force_measured_n": [
+        20.0,
+        1.0779638293101357e-10,
+        6.81135148283829e-10
+      ]
+    },
+    {
+      "direction": "-x",
+      "force_n": 20.0,
+      "max_slip_mm": 0.15540562160735222,
+      "residual_slip_mm": 0.008566112592478713,
+      "peg_dropped": false,
+      "wrist_force_measured_n": [
+        -20.0,
+        -1.0814917017487602e-10,
+        2.8001112539755013e-09
+      ]
+    },
+    {
+      "direction": "+y",
+      "force_n": 20.0,
+      "max_slip_mm": 0.05192311751766667,
+      "residual_slip_mm": 0.05196959951329417,
+      "peg_dropped": false,
+      "wrist_force_measured_n": [
+        7.47420969560153e-09,
+        20.0,
+        -3.676230875271358e-09
+      ]
+    },
+    {
+      "direction": "-y",
+      "force_n": 20.0,
+      "max_slip_mm": 0.05192450051436448,
+      "residual_slip_mm": 0.05197151470680773,
+      "peg_dropped": false,
+      "wrist_force_measured_n": [
+        -8.007614127336637e-09,
+        -20.0,
+        4.4997694459425475e-10
+      ]
+    },
+    {
+      "direction": "+z",
+      "force_n": 20.0,
+      "max_slip_mm": 0.03739142787277441,
+      "residual_slip_mm": 0.036905511451111324,
+      "peg_dropped": false,
+      "wrist_force_measured_n": [
+        2.694188205865089e-09,
+        1.819753930876189e-10,
+        20.0
+      ]
+    }
+  ],
+  "grasp_motion": [
+    {
+      "action_range_mm": 1.0,
+      "n_resets": 20,
+      "n_steps": 300,
+      "seeds": "2000..2019",
+      "n_dropped": 0,
+      "max_slip_mm_worst": 0.014450710539233462,
+      "max_slip_mm_median": 0.0121026794123265,
+      "n_slip_over_1mm": 0,
+      "max_abs_taxel_n_worst": 1.3256022930145264,
+      "max_abs_taxel_n_median": 1.0903136730194092
+    },
+    {
+      "action_range_mm": 2.0,
+      "n_resets": 20,
+      "n_steps": 300,
+      "seeds": "2000..2019",
+      "n_dropped": 0,
+      "max_slip_mm_worst": 0.026079060869517893,
+      "max_slip_mm_median": 0.020334797853888073,
+      "n_slip_over_1mm": 0,
+      "max_abs_taxel_n_worst": 2.6925771236419678,
+      "max_abs_taxel_n_median": 2.1711913347244263
+    },
+    {
+      "action_range_mm": 5.0,
+      "n_resets": 20,
+      "n_steps": 300,
+      "seeds": "2000..2019",
+      "n_dropped": 0,
+      "max_slip_mm_worst": 2.589776197820182,
+      "max_slip_mm_median": 1.1745121304484303,
+      "n_slip_over_1mm": 14,
+      "max_abs_taxel_n_worst": 116.25080108642578,
+      "max_abs_taxel_n_median": 84.44380569458008
+    }
+  ],
+  "grasp_hold": {
+    "n_resets": 100,
+    "n_steps": 300,
+    "seeds": "0..99",
+    "n_dropped": 0,
+    "max_slip_mm_worst": 0.0070644028171437424,
+    "max_slip_mm_median": 0.0070644028171437424,
+    "final_slip_mm_worst": 0.0070644028171437424,
+    "n_slip_over_1mm": 0,
+    "free_space_max_abs_taxel_n_worst": 0.0008439294761046767,
+    "free_space_max_abs_taxel_n_median": 0.0008439294761046767,
+    "free_space_max_wrist_force_n_worst": 1.7333164903376996e-09,
+    "pass": true
+  },
+  "wall_s": 184.99553652600002,
+  "all_pass": true
+}

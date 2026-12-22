@@ -1,0 +1,403 @@
+{
+ "generated_by": "python -m eval.offline_diagnostics",
+ "method": "PolicyRunner on the held-out episodes of each run's dataset, teacher-forced observations; R2 against the clean action labels (baseline: mean label over all frames); response = mean over episodes of the summed change of the commanded dx over the first 40 frames when the hole estimate x is moved by +5 mm",
+ "reset_seed": 123,
+ "runs": [
+  {
+   "run": "act_touch_s0",
+   "policy": "act",
+   "obs": "touch",
+   "seed": 0,
+   "dataset_root": "data/lerobot/tactile_touch",
+   "held_out_episodes": 24,
+   "held_out_frames": 2016,
+   "mse_per_axis": [
+    8.705399045745888e-08,
+    8.340471994156641e-08,
+    8.738243840608748e-08
+   ],
+   "mse_label_mean_baseline_per_axis": [
+    3.088790840734769e-07,
+    3.1263887904712286e-07,
+    5.334937287613594e-07
+   ],
+   "r2_per_axis": [
+    0.7181615883167076,
+    0.7332234551384917,
+    0.8362071872729078
+   ],
+   "r2_xy_mean": 0.7256925217275997,
+   "hole_x_shift_mm": 5.0,
+   "sens_steps": 40,
+   "dx_change_sum_mm": 5.108308195891216,
+   "final_train_loss": 0.2699215319752693,
+   "final_train_l1": 0.2699043071269989,
+   "val_loss": 0.3240959433809159,
+   "train_metrics_file": "results/train/act_touch_s0.json",
+   "wall_s": 2.9
+  },
+  {
+   "run": "act_touch_s1",
+   "policy": "act",
+   "obs": "touch",
+   "seed": 1,
+   "dataset_root": "data/lerobot/tactile_touch",
+   "held_out_episodes": 24,
+   "held_out_frames": 2016,
+   "mse_per_axis": [
+    8.640452684290287e-08,
+    8.758034900555045e-08,
+    8.777731570704013e-08
+   ],
+   "mse_label_mean_baseline_per_axis": [
+    3.088790840734769e-07,
+    3.1263887904712286e-07,
+    5.334937287613594e-07
+   ],
+   "r2_per_axis": [
+    0.7202642351064834,
+    0.7198673777475072,
+    0.8354670149341074
+   ],
+   "r2_xy_mean": 0.7200658064269954,
+   "hole_x_shift_mm": 5.0,
+   "sens_steps": 40,
+   "dx_change_sum_mm": 5.556222283833752,
+   "final_train_loss": 0.2744815105199814,
+   "final_train_l1": 0.2744558867812157,
+   "val_loss": 0.32964166289284114,
+   "train_metrics_file": "results/train/act_touch_s1.json",
+   "wall_s": 3.0
+  },
+  {
+   "run": "act_touch_s2",
+   "policy": "act",
+   "obs": "touch",
+   "seed": 2,
+   "dataset_root": "data/lerobot/tactile_touch",
+   "held_out_episodes": 24,
+   "held_out_frames": 2016,
+   "mse_per_axis": [
+    8.760985801710642e-08,
+    8.387017045297614e-08,
+    8.561920207915783e-08
+   ],
+   "mse_label_mean_baseline_per_axis": [
+    3.088790840734769e-07,
+    3.1263887904712286e-07,
+    5.334937287613594e-07
+   ],
+   "r2_per_axis": [
+    0.7163619599562605,
+    0.731734675135095,
+    0.8395122614131858
+   ],
+   "r2_xy_mean": 0.7240483175456778,
+   "hole_x_shift_mm": 5.0,
+   "sens_steps": 40,
+   "dx_change_sum_mm": 4.991025927855238,
+   "final_train_loss": 0.2761699250340462,
+   "final_train_l1": 0.27614999413490293,
+   "val_loss": 0.32845706599099295,
+   "train_metrics_file": "results/train/act_touch_s2.json",
+   "wall_s": 2.9
+  },
+  {
+   "run": "act_notouch_s0",
+   "policy": "act",
+   "obs": "notouch",
+   "seed": 0,
+   "dataset_root": "data/lerobot/tactile_notouch",
+   "held_out_episodes": 24,
+   "held_out_frames": 2016,
+   "mse_per_axis": [
+    3.094997303059125e-07,
+    3.1257235592403975e-07,
+    8.848491871434969e-08
+   ],
+   "mse_label_mean_baseline_per_axis": [
+    3.088790840734769e-07,
+    3.1263887904712286e-07,
+    5.334937287613594e-07
+   ],
+   "r2_per_axis": [
+    -0.002009350145210753,
+    0.0002127794319307652,
+    0.8341406581858238
+   ],
+   "r2_xy_mean": -0.000898285356639994,
+   "hole_x_shift_mm": 5.0,
+   "sens_steps": 40,
+   "dx_change_sum_mm": -0.005280405218854867,
+   "final_train_loss": 0.3019073075056076,
+   "final_train_l1": 0.3018876212835312,
+   "val_loss": 0.3284608168261392,
+   "train_metrics_file": "results/train/act_notouch_s0.json",
+   "wall_s": 3.0
+  },
+  {
+   "run": "act_notouch_s1",
+   "policy": "act",
+   "obs": "notouch",
+   "seed": 1,
+   "dataset_root": "data/lerobot/tactile_notouch",
+   "held_out_episodes": 24,
+   "held_out_frames": 2016,
+   "mse_per_axis": [
+    3.0952173605782777e-07,
+    3.125047755793204e-07,
+    9.678330179249399e-08
+   ],
+   "mse_label_mean_baseline_per_axis": [
+    3.088790840734769e-07,
+    3.1263887904712286e-07,
+    5.334937287613594e-07
+   ],
+   "r2_per_axis": [
+    -0.0020805940495407516,
+    0.00042894047026786897,
+    0.8185858678841439
+   ],
+   "r2_xy_mean": -0.0008258267896364413,
+   "hole_x_shift_mm": 5.0,
+   "sens_steps": 40,
+   "dx_change_sum_mm": -0.007234119550503237,
+   "final_train_loss": 0.3045611214637756,
+   "final_train_l1": 0.3045442807674408,
+   "val_loss": 0.32719316913021934,
+   "train_metrics_file": "results/train/act_notouch_s1.json",
+   "wall_s": 2.9
+  },
+  {
+   "run": "act_notouch_s2",
+   "policy": "act",
+   "obs": "notouch",
+   "seed": 2,
+   "dataset_root": "data/lerobot/tactile_notouch",
+   "held_out_episodes": 24,
+   "held_out_frames": 2016,
+   "mse_per_axis": [
+    3.068345641069252e-07,
+    3.101206108070732e-07,
+    1.0080311055146185e-07
+   ],
+   "mse_label_mean_baseline_per_axis": [
+    3.088790840734769e-07,
+    3.1263887904712286e-07,
+    5.334937287613594e-07
+   ],
+   "r2_per_axis": [
+    0.006619159638745042,
+    0.008054878675758381,
+    0.8110509925102555
+   ],
+   "r2_xy_mean": 0.007337019157251712,
+   "hole_x_shift_mm": 5.0,
+   "sens_steps": 40,
+   "dx_change_sum_mm": -0.07537821524768636,
+   "final_train_loss": 0.3065461266040802,
+   "final_train_l1": 0.30653728902339933,
+   "val_loss": 0.3298645291536573,
+   "train_metrics_file": "results/train/act_notouch_s2.json",
+   "wall_s": 3.0
+  },
+  {
+   "run": "diffusion_touch_s0",
+   "policy": "diffusion",
+   "obs": "touch",
+   "seed": 0,
+   "dataset_root": "data/lerobot/tactile_touch",
+   "held_out_episodes": 24,
+   "held_out_frames": 2016,
+   "mse_per_axis": [
+    1.3988374983829061e-07,
+    1.3210191425211955e-07,
+    8.352546305059102e-08
+   ],
+   "mse_label_mean_baseline_per_axis": [
+    3.088790840734769e-07,
+    3.1263887904712286e-07,
+    5.334937287613594e-07
+   ],
+   "r2_per_axis": [
+    0.54712456410608,
+    0.5774616559055397,
+    0.8434368418078382
+   ],
+   "r2_xy_mean": 0.5622931100058098,
+   "hole_x_shift_mm": 5.0,
+   "sens_steps": 40,
+   "dx_change_sum_mm": 6.948093447135761,
+   "final_train_loss": 0.038478288538753985,
+   "final_train_l1": null,
+   "val_loss": 0.04658971217287567,
+   "train_metrics_file": "results/train/diffusion_touch_s0.json",
+   "wall_s": 11.1
+  },
+  {
+   "run": "diffusion_touch_s1",
+   "policy": "diffusion",
+   "obs": "touch",
+   "seed": 1,
+   "dataset_root": "data/lerobot/tactile_touch",
+   "held_out_episodes": 24,
+   "held_out_frames": 2016,
+   "mse_per_axis": [
+    1.363919267650914e-07,
+    1.293453493450599e-07,
+    8.67036635674714e-08
+   ],
+   "mse_label_mean_baseline_per_axis": [
+    3.088790840734769e-07,
+    3.1263887904712286e-07,
+    5.334937287613594e-07
+   ],
+   "r2_per_axis": [
+    0.5584293861327103,
+    0.5862787451794689,
+    0.8374795074559248
+   ],
+   "r2_xy_mean": 0.5723540656560896,
+   "hole_x_shift_mm": 5.0,
+   "sens_steps": 40,
+   "dx_change_sum_mm": 6.110716514134158,
+   "final_train_loss": 0.038047437444329264,
+   "final_train_l1": null,
+   "val_loss": 0.047858822703748555,
+   "train_metrics_file": "results/train/diffusion_touch_s1.json",
+   "wall_s": 10.4
+  },
+  {
+   "run": "diffusion_touch_s2",
+   "policy": "diffusion",
+   "obs": "touch",
+   "seed": 2,
+   "dataset_root": "data/lerobot/tactile_touch",
+   "held_out_episodes": 24,
+   "held_out_frames": 2016,
+   "mse_per_axis": [
+    1.3632704073077814e-07,
+    1.2751972501228783e-07,
+    8.37229394821709e-08
+   ],
+   "mse_label_mean_baseline_per_axis": [
+    3.088790840734769e-07,
+    3.1263887904712286e-07,
+    5.334937287613594e-07
+   ],
+   "r2_per_axis": [
+    0.55863945550179,
+    0.5921181479381288,
+    0.8430666848201667
+   ],
+   "r2_xy_mean": 0.5753788017199594,
+   "hole_x_shift_mm": 5.0,
+   "sens_steps": 40,
+   "dx_change_sum_mm": 7.169940217863768,
+   "final_train_loss": 0.03982199978083372,
+   "final_train_l1": null,
+   "val_loss": 0.046483922798138164,
+   "train_metrics_file": "results/train/diffusion_touch_s2.json",
+   "wall_s": 10.3
+  },
+  {
+   "run": "diffusion_notouch_s0",
+   "policy": "diffusion",
+   "obs": "notouch",
+   "seed": 0,
+   "dataset_root": "data/lerobot/tactile_notouch",
+   "held_out_episodes": 24,
+   "held_out_frames": 2016,
+   "mse_per_axis": [
+    1.607175473111179e-07,
+    1.5410313664934631e-07,
+    9.295080934172737e-08
+   ],
+   "mse_label_mean_baseline_per_axis": [
+    3.088790840734769e-07,
+    3.1263887904712286e-07,
+    5.334937287613594e-07
+   ],
+   "r2_per_axis": [
+    0.47967487732874126,
+    0.5070890187457493,
+    0.8257696307742245
+   ],
+   "r2_xy_mean": 0.4933819480372453,
+   "hole_x_shift_mm": 5.0,
+   "sens_steps": 40,
+   "dx_change_sum_mm": 7.215588683417688,
+   "final_train_loss": 0.0435326224938035,
+   "final_train_l1": null,
+   "val_loss": 0.04732917962007192,
+   "train_metrics_file": "results/train/diffusion_notouch_s0.json",
+   "wall_s": 11.1
+  },
+  {
+   "run": "diffusion_notouch_s1",
+   "policy": "diffusion",
+   "obs": "notouch",
+   "seed": 1,
+   "dataset_root": "data/lerobot/tactile_notouch",
+   "held_out_episodes": 24,
+   "held_out_frames": 2016,
+   "mse_per_axis": [
+    1.5640560011158022e-07,
+    1.5347537987733864e-07,
+    9.371926935435648e-08
+   ],
+   "mse_label_mean_baseline_per_axis": [
+    3.088790840734769e-07,
+    3.1263887904712286e-07,
+    5.334937287613594e-07
+   ],
+   "r2_per_axis": [
+    0.4936348617429399,
+    0.5090969480663796,
+    0.824329201447317
+   ],
+   "r2_xy_mean": 0.5013659049046597,
+   "hole_x_shift_mm": 5.0,
+   "sens_steps": 40,
+   "dx_change_sum_mm": 6.501528191923474,
+   "final_train_loss": 0.043173565194010735,
+   "final_train_l1": null,
+   "val_loss": 0.04841601135797831,
+   "train_metrics_file": "results/train/diffusion_notouch_s1.json",
+   "wall_s": 10.8
+  },
+  {
+   "run": "diffusion_notouch_s2",
+   "policy": "diffusion",
+   "obs": "notouch",
+   "seed": 2,
+   "dataset_root": "data/lerobot/tactile_notouch",
+   "held_out_episodes": 24,
+   "held_out_frames": 2016,
+   "mse_per_axis": [
+    1.5623798236007989e-07,
+    1.557473064067583e-07,
+    9.265035260910218e-08
+   ],
+   "mse_label_mean_baseline_per_axis": [
+    3.088790840734769e-07,
+    3.1263887904712286e-07,
+    5.334937287613594e-07
+   ],
+   "r2_per_axis": [
+    0.4941775263652568,
+    0.5018300126924293,
+    0.8263328177742344
+   ],
+   "r2_xy_mean": 0.49800376952884307,
+   "hole_x_shift_mm": 5.0,
+   "sens_steps": 40,
+   "dx_change_sum_mm": 6.610032141907141,
+   "final_train_loss": 0.044999519884586336,
+   "final_train_l1": null,
+   "val_loss": 0.04782076204171429,
+   "train_metrics_file": "results/train/diffusion_notouch_s2.json",
+   "wall_s": 11.1
+  }
+ ]
+}

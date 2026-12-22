@@ -1,0 +1,64 @@
+{
+ "mode": "render",
+ "generated_by": "python -m analysis.demo_video",
+ "rule": "first evaluation seed at the primary sigma, training seed 0",
+ "eval_seed": 10000,
+ "sigma_mm": 2.0,
+ "panels": [
+  {
+   "run": "diffusion_touch_s0",
+   "obs": "touch",
+   "eval_seed": 10000,
+   "sigma_mm": 2.0,
+   "success": true,
+   "steps": 64,
+   "final_depth_mm": 15.41,
+   "eval_record": {
+    "success": true,
+    "steps": 64,
+    "failure_mode": "none",
+    "file": "results/eval/diffusion_touch_s0_sigma2.jsonl"
+   },
+   "matches_eval_record": true,
+   "frames": 32
+  },
+  {
+   "run": "diffusion_notouch_s0",
+   "obs": "notouch",
+   "eval_seed": 10000,
+   "sigma_mm": 2.0,
+   "success": false,
+   "steps": 300,
+   "final_depth_mm": -0.04,
+   "eval_record": {
+    "success": false,
+    "steps": 300,
+    "failure_mode": "stuck_on_surface",
+    "file": "results/eval/diffusion_notouch_s0_sigma2.jsonl"
+   },
+   "matches_eval_record": true,
+   "frames": 150
+  },
+  {
+   "run": "act_notouch_s0",
+   "obs": "notouch",
+   "eval_seed": 10000,
+   "sigma_mm": 2.0,
+   "success": false,
+   "steps": 300,
+   "final_depth_mm": -0.31,
+   "eval_record": {
+    "success": false,
+    "steps": 300,
+    "failure_mode": "timeout_searching",
+    "file": "results/eval/act_notouch_s0_sigma2.jsonl"
+   },
+   "matches_eval_record": true,
+   "frames": 150
+  }
+ ],
+ "fps": 10,
+ "frames": 170,
+ "mp4_bytes": 541969,
+ "gif_bytes": 2556524
+}

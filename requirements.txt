@@ -1,0 +1,15 @@
+# Top-level dependencies for the local steps (simulator, demonstrations, datasets, evaluation,
+# report), pinned to the versions they ran with (Python 3.12, CPU). The reported training runs
+# used Colab GPUs with Colab's CUDA build of PyTorch: see colab/requirements-colab.txt.
+# The exact, complete local environment is in requirements-lock.txt.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0+cpu
+torchvision==0.29.2+cpu
+lerobot[dataset,diffusion,training]==0.7.0
+mujoco==4.1.0
+numpy==2.2.6
+scipy==1.18.1
+matplotlib==3.11.2
+imageio==2.38.2
+imageio-ffmpeg==0.8.2
+pytest==9.2.0

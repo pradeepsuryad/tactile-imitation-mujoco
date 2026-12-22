@@ -1,0 +1,28 @@
+{
+ "fix": "none",
+ "cfg": {},
+ "n": 50,
+ "protocol": "steps 0-99 free-space jitter U(+-j) per axis (z kept above start, as in acceptance grasp_motion); steps 100-299 servo to true hole + 3 mm (random dir), descend -1 mm/step + jitter (force limiter active); spike = any |tared taxel| > 70 N or |wrist force| > 150 N in the 20 Hz signal (unclipped)",
+ "levels": [
+  {
+   "jitter_mm": 2.0,
+   "n_episodes": 50,
+   "seeds": "3000..3049",
+   "n_spike_episodes": 42,
+   "spike_rate": 0.84,
+   "n_taxel_over_70": 42,
+   "n_wrist_over_150": 15,
+   "n_spike_in_free_phase": 0,
+   "n_spike_in_press_phase": 42,
+   "n_peg_dropped": 0,
+   "drop_rate": 0.0,
+   "max_abs_taxel_n_median": 5378.091964304327,
+   "max_abs_taxel_n_worst": 78412.33924114279,
+   "max_wrist_force_n_median": 99.55314626210057,
+   "max_wrist_force_n_worst": 183.17349188279434,
+   "steps_per_s_incl_reset": 240.58764403946256
+  }
+ ],
+ "mujoco": "4.1.0",
+ "omp_num_threads": "2"
+}

@@ -1,0 +1,19 @@
+{
+ "synthetic": true,
+ "n_episodes": 240,
+ "n": 240,
+ "n_success": 221,
+ "sigma_mm": 2,
+ "action_noise_mm": 0.3,
+ "expert_params": {
+  "contact_fz_n": 3.0,
+  "contact_taxel_delta_n": 0.3,
+  "search_force_target_n": 4.0,
+  "ft_lever_m": 0.15,
+  "search_force_free_n": 0.8,
+  "insert_force_soft_n": 10.0,
+  "insert_force_hard_n": 20.0,
+  "contact_taxel_cue": false,
+  "peg_lost_pad_drop_n": 30.0
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "synthetic": true,
+ "imported_at": "1970-01-01T00:00:00Z",
+ "all_hashes_ok": true,
+ "runs": [
+  {
+   "run": "act_touch_s0",
+   "hashes_ok": true
+  },
+  {
+   "run": "act_touch_s1",
+   "hashes_ok": true
+  },
+  {
+   "run": "act_touch_s2",
+   "hashes_ok": true
+  },
+  {
+   "run": "act_notouch_s0",
+   "hashes_ok": true
+  },
+  {
+   "run": "act_notouch_s1",
+   "hashes_ok": true
+  },
+  {
+   "run": "act_notouch_s2",
+   "hashes_ok": true
+  },
+  {
+   "run": "diffusion_touch_s0",
+   "hashes_ok": true
+  },
+  {
+   "run": "diffusion_touch_s1",
+   "hashes_ok": true
+  },
+  {
+   "run": "diffusion_touch_s2",
+   "hashes_ok": true
+  },
+  {
+   "run": "diffusion_notouch_s0",
+   "hashes_ok": true
+  },
+  {
+   "run": "diffusion_notouch_s1",
+   "hashes_ok": true
+  },
+  {
+   "run": "diffusion_notouch_s2",
+   "hashes_ok": true
+  }
+ ]
+}

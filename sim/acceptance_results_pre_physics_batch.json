@@ -1,0 +1,361 @@
+{
+  "generated_at": "2026-12-09T12:39:18-0500",
+  "quick": false,
+  "pad_layout": "dome3",
+  "mujoco": "4.1.0",
+  "python": "3.12.3",
+  "geometry": {
+    "peg_radius_mm": 10.0,
+    "hole_side_mm": 21.0,
+    "clearance_mm": 0.5,
+    "hole_top_z_m": 0.1,
+    "peg_bottom_below_ee_m": 0.05
+  },
+  "contract": {
+    "obs_keys_shapes_dtypes_ok": true,
+    "action_clipped": true,
+    "moved_after_10_oversized_actions_m": [
+      0.04032215476036072,
+      -0.039872828871011734,
+      0.039915844798088074
+    ],
+    "truncated_at_max_steps": true,
+    "pass": true
+  },
+  "determinism": {
+    "n_steps": 50,
+    "identical_across_instances": true,
+    "identical_after_re_reset": true,
+    "different_seed_differs": true,
+    "contact_reached_in_rollout": true,
+    "pass": true
+  },
+  "throughput": {
+    "free_space_steps_per_s": [
+      546.8715134095984,
+      431.34399004418873,
+      543.5323708954963
+    ],
+    "free_space_steps_per_s_min": 431.34399004418873,
+    "in_contact_steps_per_s": 567.9660739019546,
+    "reset_s": 0.014535584199984441,
+    "processes": 1,
+    "omp_num_threads": "2",
+    "note": "single process on a machine shared with other jobs; re-measure on an idle machine",
+    "pass": true
+  },
+  "taxel_response": {
+    "seed": 500,
+    "offset_mm": [
+      0.0,
+      3.0
+    ],
+    "descent_mm_per_step": 0.25,
+    "raw_taxel_baseline_n": [
+      8.153428367397558,
+      9.738155278142099,
+      8.096583627015228,
+      8.135848661832727,
+      9.751048047902277,
+      8.135639797819481,
+      8.118268964670524,
+      9.763940671101729,
+      8.174697640342485,
+      8.174897603237849,
+      9.76392940956374,
+      8.118050258396305,
+      8.135839752806822,
+      9.751036789461855,
+      8.135629953131742,
+      8.09678357414038,
+      9.738144022794344,
+      8.153209656256895
+    ],
+    "n_taxels_loaded_at_rest": 18,
+    "min_raw_taxel_baseline_n": 8.096583627015228,
+    "n_taxels_changed_over_0p5n_when_pressed": 12,
+    "all_expected_taxels_loaded": true,
+    "free_space": {
+      "max_abs_taxel_n": 0.0038603285793215036,
+      "wrist_force_n": 1.1477563344186592e-09
+    },
+    "pressed": {
+      "max_abs_taxel_n": 10.179813385009766,
+      "max_force_n": 49.225074768066406,
+      "final_wrist_ft": [
+        -0.6420381665229797,
+        -2.7336175441741943,
+        41.68475341796875,
+        -0.08184722810983658,
+        0.2740378677845001,
+        0.013648444786667824
+      ],
+      "final_taxels": [
+        5.024468898773193,
+        4.4132208824157715,
+        2.32051420211792,
+        0.32620248198509216,
+        -0.030769724398851395,
+        -0.37855759263038635,
+        -4.3442063331604,
+        -4.44695520401001,
+        -3.0717408657073975,
+        -2.3356387615203857,
+        -4.399883270263672,
+        -5.000713348388672,
+        0.3601442575454712,
+        0.016888879239559174,
+        -0.3331158757209778,
+        3.0626063346862793,
+        4.461615085601807,
+        4.360147953033447
+      ],
+      "contact_made": true,
+      "depth_m": -6.4169720081774795e-06
+    },
+    "pass": true
+  },
+  "contact_speed": [
+    {
+      "descent_mm_per_step": 0.25,
+      "peak_wrist_force_n": 47.372224073222675,
+      "final_force_n": 42.33815085123588,
+      "peg_dropped": false
+    },
+    {
+      "descent_mm_per_step": 0.5,
+      "peak_wrist_force_n": 49.96297622614355,
+      "final_force_n": 49.88418693622892,
+      "peg_dropped": false
+    },
+    {
+      "descent_mm_per_step": 1.0,
+      "peak_wrist_force_n": 83.25634231940717,
+      "final_force_n": 66.09932998127651,
+      "peg_dropped": false
+    },
+    {
+      "descent_mm_per_step": 2.0,
+      "peak_wrist_force_n": 86.14422553143385,
+      "final_force_n": 66.02354094150658,
+      "peg_dropped": false
+    }
+  ],
+  "insertion": {
+    "seeds": "1000..1049",
+    "descent_mm_per_step": 1.0,
+    "oracle_xy": {
+      "n": 50,
+      "n_success": 50,
+      "success_rate": 1.0,
+      "n_peg_dropped": 0,
+      "median_steps": 57.0,
+      "mean_peak_wrist_force_n": 1.2025807075121422,
+      "max_peak_wrist_force_n": 1.6206132462437146,
+      "max_depth_mm": 15.095344531120936,
+      "min_depth_mm": 15.080852946585843
+    },
+    "offset_3mm_random_direction": {
+      "n": 50,
+      "n_success": 0,
+      "success_rate": 0.0,
+      "n_peg_dropped": 0,
+      "median_steps": 150.0,
+      "mean_peak_wrist_force_n": 66.88359500093918,
+      "max_peak_wrist_force_n": 80.18980197684094,
+      "max_depth_mm": 0.14760050196413466,
+      "min_depth_mm": -0.10862208825676567
+    },
+    "pass": true
+  },
+  "grasp_hold": {
+    "n_resets": 100,
+    "n_steps": 300,
+    "seeds": "0..99",
+    "n_dropped": 0,
+    "max_slip_mm_worst": 0.004718864726244606,
+    "max_slip_mm_median": 0.004718864726244606,
+    "final_slip_mm_worst": 0.004718864726244606,
+    "n_slip_over_1mm": 0,
+    "free_space_max_abs_taxel_n_worst": 0.02037041448056698,
+    "free_space_max_abs_taxel_n_median": 0.02037041448056698,
+    "free_space_max_wrist_force_n_worst": 2.2049864156770127e-09,
+    "pass": true
+  },
+  "saturation": {
+    "ranges": {
+      "touch_taxels": 70.0,
+      "wrist_force": 150.0,
+      "wrist_torque": 15.0
+    },
+    "action_range_mm": 2.0,
+    "n_resets": 20,
+    "n_steps": 300,
+    "seeds": "2000..2019",
+    "n_dropped": 0,
+    "max_slip_mm_worst": 0.1008530484505495,
+    "max_slip_mm_median": 0.08287993375676299,
+    "n_slip_over_1mm": 0,
+    "max_abs_taxel_n_worst": 70.0,
+    "max_abs_taxel_n_median": 20.144371032714844,
+    "max_abs_taxel_unclipped_n_worst": 6551.418172251642,
+    "max_abs_taxel_unclipped_n_median": 20.144370693396727,
+    "obs_max_abs": {
+      "touch_taxels": 70.0,
+      "wrist_force": 1.0413250923156738,
+      "wrist_torque": 0.03645135834813118
+    },
+    "unclipped_max_abs": {
+      "touch_taxels": 6551.418172251642,
+      "wrist_force": 1.0413251343406427,
+      "wrist_torque": 0.036451357227856834
+    },
+    "n_steps_with_saturated_channel": 1,
+    "n_steps_total": 6000,
+    "pass": true
+  },
+  "all_pass": true,
+  "wall_s": 254.96703133000028,
+  "lateral_load": [
+    {
+      "direction": "+x",
+      "force_n": 20.0,
+      "max_slip_mm": 0.13653058145539335,
+      "residual_slip_mm": 0.01854874986620623,
+      "peg_dropped": false,
+      "wrist_force_measured_n": [
+        20.0,
+        -2.556629907779495e-10,
+        2.90718560336245e-10
+      ]
+    },
+    {
+      "direction": "-x",
+      "force_n": 20.0,
+      "max_slip_mm": 0.13555617084251168,
+      "residual_slip_mm": 0.018107953845359313,
+      "peg_dropped": false,
+      "wrist_force_measured_n": [
+        -20.0,
+        -2.1008783601672576e-09,
+        1.159625284685717e-09
+      ]
+    },
+    {
+      "direction": "+y",
+      "force_n": 20.0,
+      "max_slip_mm": 0.020403764300376208,
+      "residual_slip_mm": 0.013480310649488614,
+      "peg_dropped": false,
+      "wrist_force_measured_n": [
+        5.994425400501768e-09,
+        20.0,
+        -3.6513556622708165e-09
+      ]
+    },
+    {
+      "direction": "-y",
+      "force_n": 20.0,
+      "max_slip_mm": 0.02044139172253222,
+      "residual_slip_mm": 0.013534995895195622,
+      "peg_dropped": false,
+      "wrist_force_measured_n": [
+        -9.490078056728635e-09,
+        -20.0,
+        4.615374749050716e-10
+      ]
+    },
+    {
+      "direction": "+z",
+      "force_n": 20.0,
+      "max_slip_mm": 0.024930813268573063,
+      "residual_slip_mm": 0.024569532387730117,
+      "peg_dropped": false,
+      "wrist_force_measured_n": [
+        2.914788410635083e-10,
+        2.463944381858596e-09,
+        20.0
+      ]
+    }
+  ],
+  "grasp_motion": [
+    {
+      "action_range_mm": 1.0,
+      "n_resets": 20,
+      "n_steps": 300,
+      "seeds": "2000..2019",
+      "n_dropped": 0,
+      "max_slip_mm_worst": 0.07069945394031794,
+      "max_slip_mm_median": 0.036547461001263354,
+      "n_slip_over_1mm": 0,
+      "max_abs_taxel_n_worst": 15.797605514526367,
+      "max_abs_taxel_n_median": 12.250897884368896,
+      "max_abs_taxel_unclipped_n_worst": 15.797605126770655,
+      "max_abs_taxel_unclipped_n_median": 12.250897916428967,
+      "obs_max_abs": {
+        "touch_taxels": 15.797605514526367,
+        "wrist_force": 0.5215544104576111,
+        "wrist_torque": 0.018255101516842842
+      },
+      "unclipped_max_abs": {
+        "touch_taxels": 15.797605126770655,
+        "wrist_force": 0.5215544276406041,
+        "wrist_torque": 0.0182551013333144
+      },
+      "n_steps_with_saturated_channel": 0,
+      "n_steps_total": 6000
+    },
+    {
+      "action_range_mm": 2.0,
+      "n_resets": 20,
+      "n_steps": 300,
+      "seeds": "2000..2019",
+      "n_dropped": 0,
+      "max_slip_mm_worst": 0.1008530484505495,
+      "max_slip_mm_median": 0.08287993375676299,
+      "n_slip_over_1mm": 0,
+      "max_abs_taxel_n_worst": 70.0,
+      "max_abs_taxel_n_median": 20.144371032714844,
+      "max_abs_taxel_unclipped_n_worst": 6551.418172251642,
+      "max_abs_taxel_unclipped_n_median": 20.144370693396727,
+      "obs_max_abs": {
+        "touch_taxels": 70.0,
+        "wrist_force": 1.0413250923156738,
+        "wrist_torque": 0.03645135834813118
+      },
+      "unclipped_max_abs": {
+        "touch_taxels": 6551.418172251642,
+        "wrist_force": 1.0413251343406427,
+        "wrist_torque": 0.036451357227856834
+      },
+      "n_steps_with_saturated_channel": 1,
+      "n_steps_total": 6000
+    },
+    {
+      "action_range_mm": 5.0,
+      "n_resets": 20,
+      "n_steps": 300,
+      "seeds": "2000..2019",
+      "n_dropped": 0,
+      "max_slip_mm_worst": 0.4715072706409707,
+      "max_slip_mm_median": 0.1106590933704067,
+      "n_slip_over_1mm": 0,
+      "max_abs_taxel_n_worst": 70.0,
+      "max_abs_taxel_n_median": 27.893386840820312,
+      "max_abs_taxel_unclipped_n_worst": 6532.7079660439,
+      "max_abs_taxel_unclipped_n_median": 27.8933865903901,
+      "obs_max_abs": {
+        "touch_taxels": 70.0,
+        "wrist_force": 2.5870347023010254,
+        "wrist_torque": 0.09071548283100128
+      },
+      "unclipped_max_abs": {
+        "touch_taxels": 6532.7079660439,
+        "wrist_force": 2.5870347058984167,
+        "wrist_torque": 0.09071548590601047
+      },
+      "n_steps_with_saturated_channel": 7,
+      "n_steps_total": 6000
+    }
+  ]
+}

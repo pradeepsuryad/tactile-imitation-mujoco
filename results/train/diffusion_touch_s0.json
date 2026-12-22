@@ -1,0 +1,157 @@
+{
+  "run": "diffusion_touch_s0",
+  "policy": "diffusion",
+  "obs": "touch",
+  "seed": 0,
+  "steps": 100000,
+  "wall_s": 5798.394123279999,
+  "final_train_loss": 0.038478288538753985,
+  "val_loss": 0.04658971217287567,
+  "framework": "lerobot-0.7.0",
+  "device": "cuda",
+  "gpu_name": "NVIDIA L4",
+  "torch_version": "2.14.1+cu130",
+  "cuda_version": "13.0",
+  "cudnn_version": 92900,
+  "lerobot_version": "0.7.0",
+  "n_resumes": 0,
+  "sessions": [
+    {
+      "resumed": false,
+      "device": "cuda",
+      "fast_data": true,
+      "steps_done": 100000,
+      "wall_s": 5783.357038149001
+    }
+  ],
+  "steps_this_session": 100000,
+  "save_every": 10000,
+  "num_workers": 0,
+  "fast_data": true,
+  "fast_data_proof": "results/proofs/fastdata_proof.json",
+  "fast_data_info": {
+    "train": {
+      "rows": 17014,
+      "bytes": 2858352,
+      "preload_s": 1.632,
+      "delta_keys": [
+        "action",
+        "observation.environment_state",
+        "observation.state"
+      ]
+    }
+  },
+  "determinism": {
+    "requested": {
+      "CUBLAS_WORKSPACE_CONFIG": {
+        "value": ":4096:8",
+        "ok": true,
+        "cuda_initialised_before": false
+      },
+      "use_deterministic_algorithms": {
+        "value": {
+          "enabled": true,
+          "warn_only": false
+        },
+        "ok": true
+      },
+      "cudnn.deterministic": {
+        "value": true,
+        "ok": true
+      },
+      "cudnn.benchmark": {
+        "value": false,
+        "ok": true
+      },
+      "cuda.matmul.allow_tf32": {
+        "value": false,
+        "ok": true
+      },
+      "cudnn.allow_tf32": {
+        "value": false,
+        "ok": true
+      }
+    },
+    "after_training": {
+      "deterministic_algorithms_enabled": true,
+      "deterministic_algorithms_warn_only": false,
+      "cudnn.deterministic": true,
+      "cudnn.benchmark": false,
+      "cuda.matmul.allow_tf32": false,
+      "cudnn.allow_tf32": false,
+      "CUBLAS_WORKSPACE_CONFIG": ":4096:8"
+    }
+  },
+  "train_wall_s_all_sessions": 5783.357038149001,
+  "final_train_loss_window_steps": 50,
+  "final_train_loss_terms": {},
+  "last_step_train_loss": 0.046104565262794495,
+  "steps_per_s": 17.305795520826102,
+  "steps_per_s_warmup_skipped": 10,
+  "train_loop_s": 5779.349023269,
+  "startup_s": 16.996206425999844,
+  "post_train_s": 1.8327282030004426,
+  "threads": 2,
+  "torch_num_threads": 2,
+  "batch_size": 64,
+  "dataset_root": "data/lerobot/tactile_touch",
+  "dataset_folder_check": {
+    "checked": true,
+    "manifest": "data/manifest.json",
+    "folder_sha256": "46e834187444052ad493d8c7c1ac95ddb536c522b53ec814771a1bdc583d203a",
+    "result": "folder hash matches the manifest"
+  },
+  "n_train_episodes": 215,
+  "n_held_out_episodes": 24,
+  "n_held_out_frames": 1848,
+  "split_source": "data/lerobot/tactile_touch/meta/split.json",
+  "degenerate_stat_channels": [],
+  "masked_stat_channels": {
+    "observation.state": [
+      3
+    ]
+  },
+  "smallest_input_std": {
+    "observation.state": {
+      "channel": 1,
+      "std": 0.00574734642516047
+    },
+    "observation.environment_state": {
+      "channel": 1,
+      "std": 0.006124436406419501
+    },
+    "action": {
+      "channel": 1,
+      "std": 0.0005494568180968569
+    }
+  },
+  "config_hash": "84577ff19c3e75db",
+  "policy_cli_args": [
+    "--policy.type=diffusion",
+    "--policy.n_obs_steps=2",
+    "--policy.horizon=16",
+    "--policy.n_action_steps=8",
+    "--policy.drop_n_last_frames=7",
+    "--policy.down_dims=[32,64,128]",
+    "--policy.kernel_size=5",
+    "--policy.n_groups=8",
+    "--policy.diffusion_step_embed_dim=128",
+    "--policy.use_film_scale_modulation=true",
+    "--policy.noise_scheduler_type=DDIM",
+    "--policy.num_train_timesteps=100",
+    "--policy.num_inference_steps=8",
+    "--policy.beta_schedule=squaredcos_cap_v2",
+    "--policy.beta_start=0.0001",
+    "--policy.beta_end=0.02",
+    "--policy.prediction_type=epsilon",
+    "--policy.clip_sample=true",
+    "--policy.clip_sample_range=1.0",
+    "--policy.optimizer_lr=0.0001",
+    "--policy.optimizer_betas=[0.95,0.999]",
+    "--policy.optimizer_eps=1e-08",
+    "--policy.optimizer_weight_decay=1e-06",
+    "--policy.scheduler_name=cosine",
+    "--policy.scheduler_warmup_steps=500",
+    "--policy.normalization_mapping={\"VISUAL\":\"MEAN_STD\",\"STATE\":\"MIN_MAX\",\"ENV\":\"MEAN_STD\",\"ACTION\":\"MIN_MAX\"}"
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "imported_utc": "2026-12-14T13:18:37Z",
+  "tar": "colab_returns/colab_out.tar.gz",
+  "staging": "colab_returns/staging-20261214T131837Z",
+  "local_manifest": "data/manifest.json",
+  "tar_sha256": {
+    "expected": "133670817c8586432190df4b81dc2358cb4a95244da201cef34275ae15c921d7",
+    "actual": "133670817c8586432190df4b81dc2358cb4a95244da201cef34275ae15c921d7",
+    "ok": true
+  },
+  "runs": [
+    "act_notouch_s0",
+    "act_notouch_s1",
+    "act_notouch_s2",
+    "act_touch_s0",
+    "act_touch_s1",
+    "act_touch_s2",
+    "diffusion_notouch_s0",
+    "diffusion_notouch_s1",
+    "diffusion_notouch_s2",
+    "diffusion_touch_s0",
+    "diffusion_touch_s1",
+    "diffusion_touch_s2"
+  ],
+  "all_hashes_ok": true,
+  "integrity_problems": [],
+  "fast_data_problems": [],
+  "pairs": {
+    "act_s0": {
+      "ok": true,
+      "steps": 100000,
+      "batch_size": 64,
+      "config_hash": "aa5961306beccdf8",
+      "gpu_name_set": [
+        "NVIDIA L4"
+      ],
+      "n_resumes": {
+        "touch": 0,
+        "notouch": 0
+      },
+      "differences": {}
+    },
+    "act_s1": {
+      "ok": true,
+      "steps": 100000,
+      "batch_size": 64,
+      "config_hash": "aa5961306beccdf8",
+      "gpu_name_set": [
+        "NVIDIA L4"
+      ],
+      "n_resumes": {
+        "touch": 0,
+        "notouch": 0
+      },
+      "differences": {}
+    },
+    "act_s2": {
+      "ok": true,
+      "steps": 100000,
+      "batch_size": 64,
+      "config_hash": "aa5961306beccdf8",
+      "gpu_name_set": [
+        "NVIDIA L4"
+      ],
+      "n_resumes": {
+        "touch": 0,
+        "notouch": 0
+      },
+      "differences": {}
+    },
+    "diffusion_s0": {
+      "ok": true,
+      "steps": 100000,
+      "batch_size": 64,
+      "config_hash": "84577ff19c3e75db",
+      "gpu_name_set": [
+        "NVIDIA L4"
+      ],
+      "n_resumes": {
+        "touch": 0,
+        "notouch": 0
+      },
+      "differences": {}
+    },
+    "diffusion_s1": {
+      "ok": true,
+      "steps": 100000,
+      "batch_size": 64,
+      "config_hash": "84577ff19c3e75db",
+      "gpu_name_set": [
+        "NVIDIA L4"
+      ],
+      "n_resumes": {
+        "touch": 0,
+        "notouch": 0
+      },
+      "differences": {}
+    },
+    "diffusion_s2": {
+      "ok": true,
+      "steps": 100000,
+      "batch_size": 64,
+      "config_hash": "84577ff19c3e75db",
+      "gpu_name_set": [
+        "NVIDIA L4"
+      ],
+      "n_resumes": {
+        "touch": 0,
+        "notouch": 0
+      },
+      "differences": {}
+    }
+  },
+  "fairness_violations": [],
+  "gpu_names_all_runs": [
+    "NVIDIA L4"
+  ],
+  "one_gpu_type_for_all_runs": true,
+  "n_resumes": {
+    "act_notouch_s0": 0,
+    "act_notouch_s1": 0,
+    "act_notouch_s2": 0,
+    "act_touch_s0": 0,
+    "act_touch_s1": 0,
+    "act_touch_s2": 0,
+    "diffusion_notouch_s0": 0,
+    "diffusion_notouch_s1": 0,
+    "diffusion_notouch_s2": 0,
+    "diffusion_touch_s0": 0,
+    "diffusion_touch_s1": 0,
+    "diffusion_touch_s2": 0
+  },
+  "pack_created_utc": "2026-12-14T09:18:05Z",
+  "runs_left_out_on_colab": [],
+  "copied": [
+    "runs/act_notouch_s0",
+    "results/train/act_notouch_s0.json",
+    "runs/act_notouch_s1",
+    "results/train/act_notouch_s1.json",
+    "runs/act_notouch_s2",
+    "results/train/act_notouch_s2.json",
+    "runs/act_touch_s0",
+    "results/train/act_touch_s0.json",
+    "runs/act_touch_s1",
+    "results/train/act_touch_s1.json",
+    "runs/act_touch_s2",
+    "results/train/act_touch_s2.json",
+    "runs/diffusion_notouch_s0",
+    "results/train/diffusion_notouch_s0.json",
+    "runs/diffusion_notouch_s1",
+    "results/train/diffusion_notouch_s1.json",
+    "runs/diffusion_notouch_s2",
+    "results/train/diffusion_notouch_s2.json",
+    "runs/diffusion_touch_s0",
+    "results/train/diffusion_touch_s0.json",
+    "runs/diffusion_touch_s1",
+    "results/train/diffusion_touch_s1.json",
+    "runs/diffusion_touch_s2",
+    "results/train/diffusion_touch_s2.json"
+  ],
+  "ok": true,
+  "allow_mismatch_used": false
+}

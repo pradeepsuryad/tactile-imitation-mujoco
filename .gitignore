@@ -1,0 +1,26 @@
+# generated artefacts (rebuilt by the Makefile)
+dist/
+colab_returns/
+runs/
+data/raw/*
+!data/raw/summary.json
+data/lerobot/
+data/npz/
+logs/
+outputs/
+wandb/
+third_party/
+
+# python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,2961 @@
+{
+  "format": "lerobot",
+  "protocol": "CONTRACTS v1 \u00a75",
+  "generated_at": "2026-12-13T18:59:32+00:00",
+  "synthetic": false,
+  "lerobot_version": "0.7.0",
+  "raw_dir": "data/raw",
+  "fps": 20,
+  "task": "insert the peg into the hole",
+  "action_label": "clean",
+  "action_label_source": "raw 'action_clean' (the expert's intended action, clipped, float32; docs/PROTOCOL.md \u00a710.25). 'action_executed' (with the data-collection noise) is used only by the --audit_env replay.",
+  "counts": {
+    "generated": 240,
+    "successful": 239,
+    "used": 239,
+    "expert_failures_filtered": 1,
+    "rejected_invalid": 0,
+    "excluded_other_sigma": 0,
+    "sigma_mm_counts": {
+      "2": 240
+    },
+    "rejected": [],
+    "saturation_expert_failures": {
+      "limits_source": "sim/constants.py",
+      "n_episodes": 1,
+      "groups": {
+        "taxels": {
+          "limit": 70.0,
+          "episodes_at_limit": 0,
+          "frames_at_limit": 0,
+          "values_beyond_limit": 0,
+          "max_abs": 11.53502082824707
+        },
+        "wrist_force": {
+          "limit": 150.0,
+          "episodes_at_limit": 0,
+          "frames_at_limit": 0,
+          "values_beyond_limit": 0,
+          "max_abs": 20.53533363342285
+        },
+        "wrist_torque": {
+          "limit": 15.0,
+          "episodes_at_limit": 0,
+          "frames_at_limit": 0,
+          "values_beyond_limit": 0,
+          "max_abs": 1.0881905555725098
+        }
+      },
+      "episodes_at_limit": 0,
+      "episode_indices_at_limit": [],
+      "note": "episode indices refer to the list counted here; values beyond the limit mean the recording was made without the environment's clipping"
+    }
+  },
+  "split": {
+    "seed": 0,
+    "val_fraction": 0.1,
+    "by": "episode",
+    "train_episode_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      40,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      101,
+      102,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      139,
+      140,
+      141,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      187,
+      188,
+      189,
+      190,
+      191,
+      193,
+      194,
+      195,
+      196,
+      197,
+      199,
+      201,
+      202,
+      203,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212,
+      214,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      226,
+      227,
+      228,
+      229,
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      237,
+      238
+    ],
+    "val_episode_ids": [
+      0,
+      6,
+      17,
+      39,
+      41,
+      71,
+      72,
+      84,
+      100,
+      103,
+      117,
+      138,
+      142,
+      153,
+      164,
+      186,
+      192,
+      198,
+      200,
+      204,
+      213,
+      215,
+      225,
+      236
+    ],
+    "n_train_episodes": 215,
+    "n_val_episodes": 24,
+    "train_frames": 17014,
+    "val_frames": 2016
+  },
+  "total_frames": 19030,
+  "feature_shapes": {
+    "touch": {
+      "observation.state": [
+        4
+      ],
+      "observation.environment_state": [
+        26
+      ],
+      "action": [
+        3
+      ]
+    },
+    "notouch": {
+      "observation.state": [
+        4
+      ],
+      "observation.environment_state": [
+        2
+      ],
+      "action": [
+        3
+      ]
+    }
+  },
+  "episode_list_sha256": "53c2323b8ab7cd015273e2a2cfd1c76edebcc98466e937d7d017a899260b65f3",
+  "episodes": [
+    {
+      "episode_index": 0,
+      "raw_file": "ep_00000.npz",
+      "seed": 0,
+      "sigma_mm": 2.0,
+      "frames": 68
+    },
+    {
+      "episode_index": 1,
+      "raw_file": "ep_00001.npz",
+      "seed": 1,
+      "sigma_mm": 2.0,
+      "frames": 88
+    },
+    {
+      "episode_index": 2,
+      "raw_file": "ep_00002.npz",
+      "seed": 2,
+      "sigma_mm": 2.0,
+      "frames": 103
+    },
+    {
+      "episode_index": 3,
+      "raw_file": "ep_00003.npz",
+      "seed": 3,
+      "sigma_mm": 2.0,
+      "frames": 68
+    },
+    {
+      "episode_index": 4,
+      "raw_file": "ep_00004.npz",
+      "seed": 4,
+      "sigma_mm": 2.0,
+      "frames": 92
+    },
+    {
+      "episode_index": 5,
+      "raw_file": "ep_00005.npz",
+      "seed": 5,
+      "sigma_mm": 2.0,
+      "frames": 59
+    },
+    {
+      "episode_index": 6,
+      "raw_file": "ep_00006.npz",
+      "seed": 6,
+      "sigma_mm": 2.0,
+      "frames": 91
+    },
+    {
+      "episode_index": 7,
+      "raw_file": "ep_00007.npz",
+      "seed": 7,
+      "sigma_mm": 2.0,
+      "frames": 56
+    },
+    {
+      "episode_index": 8,
+      "raw_file": "ep_00008.npz",
+      "seed": 8,
+      "sigma_mm": 2.0,
+      "frames": 94
+    },
+    {
+      "episode_index": 9,
+      "raw_file": "ep_00009.npz",
+      "seed": 9,
+      "sigma_mm": 2.0,
+      "frames": 58
+    },
+    {
+      "episode_index": 10,
+      "raw_file": "ep_00010.npz",
+      "seed": 10,
+      "sigma_mm": 2.0,
+      "frames": 59
+    },
+    {
+      "episode_index": 11,
+      "raw_file": "ep_00011.npz",
+      "seed": 11,
+      "sigma_mm": 2.0,
+      "frames": 70
+    },
+    {
+      "episode_index": 12,
+      "raw_file": "ep_00012.npz",
+      "seed": 12,
+      "sigma_mm": 2.0,
+      "frames": 68
+    },
+    {
+      "episode_index": 13,
+      "raw_file": "ep_00013.npz",
+      "seed": 13,
+      "sigma_mm": 2.0,
+      "frames": 73
+    },
+    {
+      "episode_index": 14,
+      "raw_file": "ep_00014.npz",
+      "seed": 14,
+      "sigma_mm": 2.0,
+      "frames": 92
+    },
+    {
+      "episode_index": 15,
+      "raw_file": "ep_00015.npz",
+      "seed": 15,
+      "sigma_mm": 2.0,
+      "frames": 62
+    },
+    {
+      "episode_index": 16,
+      "raw_file": "ep_00016.npz",
+      "seed": 16,
+      "sigma_mm": 2.0,
+      "frames": 90
+    },
+    {
+      "episode_index": 17,
+      "raw_file": "ep_00017.npz",
+      "seed": 17,
+      "sigma_mm": 2.0,
+      "frames": 98
+    },
+    {
+      "episode_index": 18,
+      "raw_file": "ep_00018.npz",
+      "seed": 18,
+      "sigma_mm": 2.0,
+      "frames": 89
+    },
+    {
+      "episode_index": 19,
+      "raw_file": "ep_00019.npz",
+      "seed": 19,
+      "sigma_mm": 2.0,
+      "frames": 73
+    },
+    {
+      "episode_index": 20,
+      "raw_file": "ep_00020.npz",
+      "seed": 20,
+      "sigma_mm": 2.0,
+      "frames": 81
+    },
+    {
+      "episode_index": 21,
+      "raw_file": "ep_00021.npz",
+      "seed": 21,
+      "sigma_mm": 2.0,
+      "frames": 117
+    },
+    {
+      "episode_index": 22,
+      "raw_file": "ep_00022.npz",
+      "seed": 22,
+      "sigma_mm": 2.0,
+      "frames": 88
+    },
+    {
+      "episode_index": 23,
+      "raw_file": "ep_00023.npz",
+      "seed": 23,
+      "sigma_mm": 2.0,
+      "frames": 113
+    },
+    {
+      "episode_index": 24,
+      "raw_file": "ep_00024.npz",
+      "seed": 24,
+      "sigma_mm": 2.0,
+      "frames": 60
+    },
+    {
+      "episode_index": 25,
+      "raw_file": "ep_00025.npz",
+      "seed": 25,
+      "sigma_mm": 2.0,
+      "frames": 107
+    },
+    {
+      "episode_index": 26,
+      "raw_file": "ep_00026.npz",
+      "seed": 26,
+      "sigma_mm": 2.0,
+      "frames": 80
+    },
+    {
+      "episode_index": 27,
+      "raw_file": "ep_00027.npz",
+      "seed": 27,
+      "sigma_mm": 2.0,
+      "frames": 81
+    },
+    {
+      "episode_index": 28,
+      "raw_file": "ep_00028.npz",
+      "seed": 28,
+      "sigma_mm": 2.0,
+      "frames": 53
+    },
+    {
+      "episode_index": 29,
+      "raw_file": "ep_00029.npz",
+      "seed": 29,
+      "sigma_mm": 2.0,
+      "frames": 48
+    },
+    {
+      "episode_index": 30,
+      "raw_file": "ep_00030.npz",
+      "seed": 30,
+      "sigma_mm": 2.0,
+      "frames": 100
+    },
+    {
+      "episode_index": 31,
+      "raw_file": "ep_00031.npz",
+      "seed": 31,
+      "sigma_mm": 2.0,
+      "frames": 69
+    },
+    {
+      "episode_index": 32,
+      "raw_file": "ep_00032.npz",
+      "seed": 32,
+      "sigma_mm": 2.0,
+      "frames": 56
+    },
+    {
+      "episode_index": 33,
+      "raw_file": "ep_00033.npz",
+      "seed": 33,
+      "sigma_mm": 2.0,
+      "frames": 55
+    },
+    {
+      "episode_index": 34,
+      "raw_file": "ep_00034.npz",
+      "seed": 34,
+      "sigma_mm": 2.0,
+      "frames": 86
+    },
+    {
+      "episode_index": 35,
+      "raw_file": "ep_00035.npz",
+      "seed": 35,
+      "sigma_mm": 2.0,
+      "frames": 84
+    },
+    {
+      "episode_index": 36,
+      "raw_file": "ep_00036.npz",
+      "seed": 36,
+      "sigma_mm": 2.0,
+      "frames": 59
+    },
+    {
+      "episode_index": 37,
+      "raw_file": "ep_00037.npz",
+      "seed": 37,
+      "sigma_mm": 2.0,
+      "frames": 84
+    },
+    {
+      "episode_index": 38,
+      "raw_file": "ep_00038.npz",
+      "seed": 38,
+      "sigma_mm": 2.0,
+      "frames": 97
+    },
+    {
+      "episode_index": 39,
+      "raw_file": "ep_00039.npz",
+      "seed": 39,
+      "sigma_mm": 2.0,
+      "frames": 58
+    },
+    {
+      "episode_index": 40,
+      "raw_file": "ep_00040.npz",
+      "seed": 40,
+      "sigma_mm": 2.0,
+      "frames": 60
+    },
+    {
+      "episode_index": 41,
+      "raw_file": "ep_00041.npz",
+      "seed": 41,
+      "sigma_mm": 2.0,
+      "frames": 66
+    },
+    {
+      "episode_index": 42,
+      "raw_file": "ep_00042.npz",
+      "seed": 42,
+      "sigma_mm": 2.0,
+      "frames": 149
+    },
+    {
+      "episode_index": 43,
+      "raw_file": "ep_00043.npz",
+      "seed": 43,
+      "sigma_mm": 2.0,
+      "frames": 89
+    },
+    {
+      "episode_index": 44,
+      "raw_file": "ep_00044.npz",
+      "seed": 44,
+      "sigma_mm": 2.0,
+      "frames": 75
+    },
+    {
+      "episode_index": 45,
+      "raw_file": "ep_00045.npz",
+      "seed": 45,
+      "sigma_mm": 2.0,
+      "frames": 75
+    },
+    {
+      "episode_index": 46,
+      "raw_file": "ep_00046.npz",
+      "seed": 46,
+      "sigma_mm": 2.0,
+      "frames": 62
+    },
+    {
+      "episode_index": 47,
+      "raw_file": "ep_00047.npz",
+      "seed": 47,
+      "sigma_mm": 2.0,
+      "frames": 88
+    },
+    {
+      "episode_index": 48,
+      "raw_file": "ep_00048.npz",
+      "seed": 48,
+      "sigma_mm": 2.0,
+      "frames": 114
+    },
+    {
+      "episode_index": 49,
+      "raw_file": "ep_00049.npz",
+      "seed": 49,
+      "sigma_mm": 2.0,
+      "frames": 91
+    },
+    {
+      "episode_index": 50,
+      "raw_file": "ep_00050.npz",
+      "seed": 50,
+      "sigma_mm": 2.0,
+      "frames": 79
+    },
+    {
+      "episode_index": 51,
+      "raw_file": "ep_00051.npz",
+      "seed": 51,
+      "sigma_mm": 2.0,
+      "frames": 86
+    },
+    {
+      "episode_index": 52,
+      "raw_file": "ep_00052.npz",
+      "seed": 52,
+      "sigma_mm": 2.0,
+      "frames": 42
+    },
+    {
+      "episode_index": 53,
+      "raw_file": "ep_00053.npz",
+      "seed": 53,
+      "sigma_mm": 2.0,
+      "frames": 115
+    },
+    {
+      "episode_index": 54,
+      "raw_file": "ep_00054.npz",
+      "seed": 54,
+      "sigma_mm": 2.0,
+      "frames": 98
+    },
+    {
+      "episode_index": 55,
+      "raw_file": "ep_00055.npz",
+      "seed": 55,
+      "sigma_mm": 2.0,
+      "frames": 67
+    },
+    {
+      "episode_index": 56,
+      "raw_file": "ep_00056.npz",
+      "seed": 56,
+      "sigma_mm": 2.0,
+      "frames": 100
+    },
+    {
+      "episode_index": 57,
+      "raw_file": "ep_00057.npz",
+      "seed": 57,
+      "sigma_mm": 2.0,
+      "frames": 92
+    },
+    {
+      "episode_index": 58,
+      "raw_file": "ep_00058.npz",
+      "seed": 58,
+      "sigma_mm": 2.0,
+      "frames": 120
+    },
+    {
+      "episode_index": 59,
+      "raw_file": "ep_00059.npz",
+      "seed": 59,
+      "sigma_mm": 2.0,
+      "frames": 82
+    },
+    {
+      "episode_index": 60,
+      "raw_file": "ep_00060.npz",
+      "seed": 60,
+      "sigma_mm": 2.0,
+      "frames": 81
+    },
+    {
+      "episode_index": 61,
+      "raw_file": "ep_00061.npz",
+      "seed": 61,
+      "sigma_mm": 2.0,
+      "frames": 78
+    },
+    {
+      "episode_index": 62,
+      "raw_file": "ep_00062.npz",
+      "seed": 62,
+      "sigma_mm": 2.0,
+      "frames": 43
+    },
+    {
+      "episode_index": 63,
+      "raw_file": "ep_00063.npz",
+      "seed": 63,
+      "sigma_mm": 2.0,
+      "frames": 64
+    },
+    {
+      "episode_index": 64,
+      "raw_file": "ep_00064.npz",
+      "seed": 64,
+      "sigma_mm": 2.0,
+      "frames": 63
+    },
+    {
+      "episode_index": 65,
+      "raw_file": "ep_00065.npz",
+      "seed": 65,
+      "sigma_mm": 2.0,
+      "frames": 123
+    },
+    {
+      "episode_index": 66,
+      "raw_file": "ep_00066.npz",
+      "seed": 66,
+      "sigma_mm": 2.0,
+      "frames": 61
+    },
+    {
+      "episode_index": 67,
+      "raw_file": "ep_00067.npz",
+      "seed": 67,
+      "sigma_mm": 2.0,
+      "frames": 56
+    },
+    {
+      "episode_index": 68,
+      "raw_file": "ep_00068.npz",
+      "seed": 68,
+      "sigma_mm": 2.0,
+      "frames": 63
+    },
+    {
+      "episode_index": 69,
+      "raw_file": "ep_00069.npz",
+      "seed": 69,
+      "sigma_mm": 2.0,
+      "frames": 135
+    },
+    {
+      "episode_index": 70,
+      "raw_file": "ep_00070.npz",
+      "seed": 70,
+      "sigma_mm": 2.0,
+      "frames": 57
+    },
+    {
+      "episode_index": 71,
+      "raw_file": "ep_00071.npz",
+      "seed": 71,
+      "sigma_mm": 2.0,
+      "frames": 47
+    },
+    {
+      "episode_index": 72,
+      "raw_file": "ep_00072.npz",
+      "seed": 72,
+      "sigma_mm": 2.0,
+      "frames": 93
+    },
+    {
+      "episode_index": 73,
+      "raw_file": "ep_00073.npz",
+      "seed": 73,
+      "sigma_mm": 2.0,
+      "frames": 47
+    },
+    {
+      "episode_index": 74,
+      "raw_file": "ep_00074.npz",
+      "seed": 74,
+      "sigma_mm": 2.0,
+      "frames": 64
+    },
+    {
+      "episode_index": 75,
+      "raw_file": "ep_00075.npz",
+      "seed": 75,
+      "sigma_mm": 2.0,
+      "frames": 69
+    },
+    {
+      "episode_index": 76,
+      "raw_file": "ep_00076.npz",
+      "seed": 76,
+      "sigma_mm": 2.0,
+      "frames": 83
+    },
+    {
+      "episode_index": 77,
+      "raw_file": "ep_00077.npz",
+      "seed": 77,
+      "sigma_mm": 2.0,
+      "frames": 143
+    },
+    {
+      "episode_index": 78,
+      "raw_file": "ep_00078.npz",
+      "seed": 78,
+      "sigma_mm": 2.0,
+      "frames": 97
+    },
+    {
+      "episode_index": 79,
+      "raw_file": "ep_00079.npz",
+      "seed": 79,
+      "sigma_mm": 2.0,
+      "frames": 83
+    },
+    {
+      "episode_index": 80,
+      "raw_file": "ep_00080.npz",
+      "seed": 80,
+      "sigma_mm": 2.0,
+      "frames": 96
+    },
+    {
+      "episode_index": 81,
+      "raw_file": "ep_00081.npz",
+      "seed": 81,
+      "sigma_mm": 2.0,
+      "frames": 94
+    },
+    {
+      "episode_index": 82,
+      "raw_file": "ep_00082.npz",
+      "seed": 82,
+      "sigma_mm": 2.0,
+      "frames": 84
+    },
+    {
+      "episode_index": 83,
+      "raw_file": "ep_00083.npz",
+      "seed": 83,
+      "sigma_mm": 2.0,
+      "frames": 54
+    },
+    {
+      "episode_index": 84,
+      "raw_file": "ep_00084.npz",
+      "seed": 84,
+      "sigma_mm": 2.0,
+      "frames": 74
+    },
+    {
+      "episode_index": 85,
+      "raw_file": "ep_00085.npz",
+      "seed": 85,
+      "sigma_mm": 2.0,
+      "frames": 94
+    },
+    {
+      "episode_index": 86,
+      "raw_file": "ep_00086.npz",
+      "seed": 86,
+      "sigma_mm": 2.0,
+      "frames": 69
+    },
+    {
+      "episode_index": 87,
+      "raw_file": "ep_00087.npz",
+      "seed": 87,
+      "sigma_mm": 2.0,
+      "frames": 105
+    },
+    {
+      "episode_index": 88,
+      "raw_file": "ep_00088.npz",
+      "seed": 88,
+      "sigma_mm": 2.0,
+      "frames": 61
+    },
+    {
+      "episode_index": 89,
+      "raw_file": "ep_00089.npz",
+      "seed": 89,
+      "sigma_mm": 2.0,
+      "frames": 86
+    },
+    {
+      "episode_index": 90,
+      "raw_file": "ep_00090.npz",
+      "seed": 90,
+      "sigma_mm": 2.0,
+      "frames": 74
+    },
+    {
+      "episode_index": 91,
+      "raw_file": "ep_00091.npz",
+      "seed": 91,
+      "sigma_mm": 2.0,
+      "frames": 63
+    },
+    {
+      "episode_index": 92,
+      "raw_file": "ep_00092.npz",
+      "seed": 92,
+      "sigma_mm": 2.0,
+      "frames": 91
+    },
+    {
+      "episode_index": 93,
+      "raw_file": "ep_00093.npz",
+      "seed": 93,
+      "sigma_mm": 2.0,
+      "frames": 75
+    },
+    {
+      "episode_index": 94,
+      "raw_file": "ep_00094.npz",
+      "seed": 94,
+      "sigma_mm": 2.0,
+      "frames": 55
+    },
+    {
+      "episode_index": 95,
+      "raw_file": "ep_00095.npz",
+      "seed": 95,
+      "sigma_mm": 2.0,
+      "frames": 81
+    },
+    {
+      "episode_index": 96,
+      "raw_file": "ep_00096.npz",
+      "seed": 96,
+      "sigma_mm": 2.0,
+      "frames": 76
+    },
+    {
+      "episode_index": 97,
+      "raw_file": "ep_00097.npz",
+      "seed": 97,
+      "sigma_mm": 2.0,
+      "frames": 74
+    },
+    {
+      "episode_index": 98,
+      "raw_file": "ep_00098.npz",
+      "seed": 98,
+      "sigma_mm": 2.0,
+      "frames": 81
+    },
+    {
+      "episode_index": 99,
+      "raw_file": "ep_00099.npz",
+      "seed": 99,
+      "sigma_mm": 2.0,
+      "frames": 83
+    },
+    {
+      "episode_index": 100,
+      "raw_file": "ep_00100.npz",
+      "seed": 100,
+      "sigma_mm": 2.0,
+      "frames": 64
+    },
+    {
+      "episode_index": 101,
+      "raw_file": "ep_00101.npz",
+      "seed": 101,
+      "sigma_mm": 2.0,
+      "frames": 73
+    },
+    {
+      "episode_index": 102,
+      "raw_file": "ep_00102.npz",
+      "seed": 102,
+      "sigma_mm": 2.0,
+      "frames": 80
+    },
+    {
+      "episode_index": 103,
+      "raw_file": "ep_00103.npz",
+      "seed": 103,
+      "sigma_mm": 2.0,
+      "frames": 86
+    },
+    {
+      "episode_index": 104,
+      "raw_file": "ep_00104.npz",
+      "seed": 104,
+      "sigma_mm": 2.0,
+      "frames": 54
+    },
+    {
+      "episode_index": 105,
+      "raw_file": "ep_00105.npz",
+      "seed": 105,
+      "sigma_mm": 2.0,
+      "frames": 93
+    },
+    {
+      "episode_index": 106,
+      "raw_file": "ep_00106.npz",
+      "seed": 106,
+      "sigma_mm": 2.0,
+      "frames": 54
+    },
+    {
+      "episode_index": 107,
+      "raw_file": "ep_00107.npz",
+      "seed": 107,
+      "sigma_mm": 2.0,
+      "frames": 90
+    },
+    {
+      "episode_index": 108,
+      "raw_file": "ep_00108.npz",
+      "seed": 108,
+      "sigma_mm": 2.0,
+      "frames": 106
+    },
+    {
+      "episode_index": 109,
+      "raw_file": "ep_00109.npz",
+      "seed": 109,
+      "sigma_mm": 2.0,
+      "frames": 54
+    },
+    {
+      "episode_index": 110,
+      "raw_file": "ep_00110.npz",
+      "seed": 110,
+      "sigma_mm": 2.0,
+      "frames": 81
+    },
+    {
+      "episode_index": 111,
+      "raw_file": "ep_00111.npz",
+      "seed": 111,
+      "sigma_mm": 2.0,
+      "frames": 57
+    },
+    {
+      "episode_index": 112,
+      "raw_file": "ep_00112.npz",
+      "seed": 112,
+      "sigma_mm": 2.0,
+      "frames": 66
+    },
+    {
+      "episode_index": 113,
+      "raw_file": "ep_00113.npz",
+      "seed": 113,
+      "sigma_mm": 2.0,
+      "frames": 97
+    },
+    {
+      "episode_index": 114,
+      "raw_file": "ep_00114.npz",
+      "seed": 114,
+      "sigma_mm": 2.0,
+      "frames": 74
+    },
+    {
+      "episode_index": 115,
+      "raw_file": "ep_00115.npz",
+      "seed": 115,
+      "sigma_mm": 2.0,
+      "frames": 77
+    },
+    {
+      "episode_index": 116,
+      "raw_file": "ep_00116.npz",
+      "seed": 116,
+      "sigma_mm": 2.0,
+      "frames": 84
+    },
+    {
+      "episode_index": 117,
+      "raw_file": "ep_00117.npz",
+      "seed": 117,
+      "sigma_mm": 2.0,
+      "frames": 79
+    },
+    {
+      "episode_index": 118,
+      "raw_file": "ep_00118.npz",
+      "seed": 118,
+      "sigma_mm": 2.0,
+      "frames": 90
+    },
+    {
+      "episode_index": 119,
+      "raw_file": "ep_00119.npz",
+      "seed": 119,
+      "sigma_mm": 2.0,
+      "frames": 153
+    },
+    {
+      "episode_index": 120,
+      "raw_file": "ep_00120.npz",
+      "seed": 120,
+      "sigma_mm": 2.0,
+      "frames": 61
+    },
+    {
+      "episode_index": 121,
+      "raw_file": "ep_00121.npz",
+      "seed": 121,
+      "sigma_mm": 2.0,
+      "frames": 69
+    },
+    {
+      "episode_index": 122,
+      "raw_file": "ep_00122.npz",
+      "seed": 122,
+      "sigma_mm": 2.0,
+      "frames": 68
+    },
+    {
+      "episode_index": 123,
+      "raw_file": "ep_00123.npz",
+      "seed": 123,
+      "sigma_mm": 2.0,
+      "frames": 66
+    },
+    {
+      "episode_index": 124,
+      "raw_file": "ep_00124.npz",
+      "seed": 124,
+      "sigma_mm": 2.0,
+      "frames": 90
+    },
+    {
+      "episode_index": 125,
+      "raw_file": "ep_00125.npz",
+      "seed": 125,
+      "sigma_mm": 2.0,
+      "frames": 55
+    },
+    {
+      "episode_index": 126,
+      "raw_file": "ep_00126.npz",
+      "seed": 126,
+      "sigma_mm": 2.0,
+      "frames": 98
+    },
+    {
+      "episode_index": 127,
+      "raw_file": "ep_00127.npz",
+      "seed": 127,
+      "sigma_mm": 2.0,
+      "frames": 59
+    },
+    {
+      "episode_index": 128,
+      "raw_file": "ep_00128.npz",
+      "seed": 128,
+      "sigma_mm": 2.0,
+      "frames": 56
+    },
+    {
+      "episode_index": 129,
+      "raw_file": "ep_00129.npz",
+      "seed": 129,
+      "sigma_mm": 2.0,
+      "frames": 46
+    },
+    {
+      "episode_index": 130,
+      "raw_file": "ep_00130.npz",
+      "seed": 130,
+      "sigma_mm": 2.0,
+      "frames": 62
+    },
+    {
+      "episode_index": 131,
+      "raw_file": "ep_00131.npz",
+      "seed": 131,
+      "sigma_mm": 2.0,
+      "frames": 48
+    },
+    {
+      "episode_index": 132,
+      "raw_file": "ep_00132.npz",
+      "seed": 132,
+      "sigma_mm": 2.0,
+      "frames": 71
+    },
+    {
+      "episode_index": 133,
+      "raw_file": "ep_00133.npz",
+      "seed": 133,
+      "sigma_mm": 2.0,
+      "frames": 92
+    },
+    {
+      "episode_index": 134,
+      "raw_file": "ep_00134.npz",
+      "seed": 134,
+      "sigma_mm": 2.0,
+      "frames": 72
+    },
+    {
+      "episode_index": 135,
+      "raw_file": "ep_00135.npz",
+      "seed": 135,
+      "sigma_mm": 2.0,
+      "frames": 73
+    },
+    {
+      "episode_index": 136,
+      "raw_file": "ep_00136.npz",
+      "seed": 136,
+      "sigma_mm": 2.0,
+      "frames": 90
+    },
+    {
+      "episode_index": 137,
+      "raw_file": "ep_00137.npz",
+      "seed": 137,
+      "sigma_mm": 2.0,
+      "frames": 53
+    },
+    {
+      "episode_index": 138,
+      "raw_file": "ep_00138.npz",
+      "seed": 138,
+      "sigma_mm": 2.0,
+      "frames": 88
+    },
+    {
+      "episode_index": 139,
+      "raw_file": "ep_00139.npz",
+      "seed": 139,
+      "sigma_mm": 2.0,
+      "frames": 55
+    },
+    {
+      "episode_index": 140,
+      "raw_file": "ep_00140.npz",
+      "seed": 140,
+      "sigma_mm": 2.0,
+      "frames": 146
+    },
+    {
+      "episode_index": 141,
+      "raw_file": "ep_00141.npz",
+      "seed": 141,
+      "sigma_mm": 2.0,
+      "frames": 55
+    },
+    {
+      "episode_index": 142,
+      "raw_file": "ep_00142.npz",
+      "seed": 142,
+      "sigma_mm": 2.0,
+      "frames": 62
+    },
+    {
+      "episode_index": 143,
+      "raw_file": "ep_00143.npz",
+      "seed": 143,
+      "sigma_mm": 2.0,
+      "frames": 69
+    },
+    {
+      "episode_index": 144,
+      "raw_file": "ep_00144.npz",
+      "seed": 144,
+      "sigma_mm": 2.0,
+      "frames": 60
+    },
+    {
+      "episode_index": 145,
+      "raw_file": "ep_00145.npz",
+      "seed": 145,
+      "sigma_mm": 2.0,
+      "frames": 116
+    },
+    {
+      "episode_index": 146,
+      "raw_file": "ep_00146.npz",
+      "seed": 146,
+      "sigma_mm": 2.0,
+      "frames": 85
+    },
+    {
+      "episode_index": 147,
+      "raw_file": "ep_00147.npz",
+      "seed": 147,
+      "sigma_mm": 2.0,
+      "frames": 59
+    },
+    {
+      "episode_index": 148,
+      "raw_file": "ep_00148.npz",
+      "seed": 148,
+      "sigma_mm": 2.0,
+      "frames": 94
+    },
+    {
+      "episode_index": 149,
+      "raw_file": "ep_00149.npz",
+      "seed": 149,
+      "sigma_mm": 2.0,
+      "frames": 76
+    },
+    {
+      "episode_index": 150,
+      "raw_file": "ep_00150.npz",
+      "seed": 150,
+      "sigma_mm": 2.0,
+      "frames": 95
+    },
+    {
+      "episode_index": 151,
+      "raw_file": "ep_00151.npz",
+      "seed": 151,
+      "sigma_mm": 2.0,
+      "frames": 82
+    },
+    {
+      "episode_index": 152,
+      "raw_file": "ep_00152.npz",
+      "seed": 152,
+      "sigma_mm": 2.0,
+      "frames": 59
+    },
+    {
+      "episode_index": 153,
+      "raw_file": "ep_00153.npz",
+      "seed": 153,
+      "sigma_mm": 2.0,
+      "frames": 172
+    },
+    {
+      "episode_index": 154,
+      "raw_file": "ep_00154.npz",
+      "seed": 154,
+      "sigma_mm": 2.0,
+      "frames": 80
+    },
+    {
+      "episode_index": 155,
+      "raw_file": "ep_00155.npz",
+      "seed": 155,
+      "sigma_mm": 2.0,
+      "frames": 57
+    },
+    {
+      "episode_index": 156,
+      "raw_file": "ep_00156.npz",
+      "seed": 156,
+      "sigma_mm": 2.0,
+      "frames": 90
+    },
+    {
+      "episode_index": 157,
+      "raw_file": "ep_00157.npz",
+      "seed": 157,
+      "sigma_mm": 2.0,
+      "frames": 107
+    },
+    {
+      "episode_index": 158,
+      "raw_file": "ep_00158.npz",
+      "seed": 158,
+      "sigma_mm": 2.0,
+      "frames": 84
+    },
+    {
+      "episode_index": 159,
+      "raw_file": "ep_00159.npz",
+      "seed": 159,
+      "sigma_mm": 2.0,
+      "frames": 60
+    },
+    {
+      "episode_index": 160,
+      "raw_file": "ep_00160.npz",
+      "seed": 160,
+      "sigma_mm": 2.0,
+      "frames": 59
+    },
+    {
+      "episode_index": 161,
+      "raw_file": "ep_00161.npz",
+      "seed": 161,
+      "sigma_mm": 2.0,
+      "frames": 88
+    },
+    {
+      "episode_index": 162,
+      "raw_file": "ep_00162.npz",
+      "seed": 162,
+      "sigma_mm": 2.0,
+      "frames": 91
+    },
+    {
+      "episode_index": 163,
+      "raw_file": "ep_00163.npz",
+      "seed": 163,
+      "sigma_mm": 2.0,
+      "frames": 88
+    },
+    {
+      "episode_index": 164,
+      "raw_file": "ep_00164.npz",
+      "seed": 164,
+      "sigma_mm": 2.0,
+      "frames": 81
+    },
+    {
+      "episode_index": 165,
+      "raw_file": "ep_00165.npz",
+      "seed": 165,
+      "sigma_mm": 2.0,
+      "frames": 59
+    },
+    {
+      "episode_index": 166,
+      "raw_file": "ep_00166.npz",
+      "seed": 166,
+      "sigma_mm": 2.0,
+      "frames": 89
+    },
+    {
+      "episode_index": 167,
+      "raw_file": "ep_00167.npz",
+      "seed": 167,
+      "sigma_mm": 2.0,
+      "frames": 63
+    },
+    {
+      "episode_index": 168,
+      "raw_file": "ep_00168.npz",
+      "seed": 168,
+      "sigma_mm": 2.0,
+      "frames": 59
+    },
+    {
+      "episode_index": 169,
+      "raw_file": "ep_00169.npz",
+      "seed": 169,
+      "sigma_mm": 2.0,
+      "frames": 100
+    },
+    {
+      "episode_index": 170,
+      "raw_file": "ep_00170.npz",
+      "seed": 170,
+      "sigma_mm": 2.0,
+      "frames": 128
+    },
+    {
+      "episode_index": 171,
+      "raw_file": "ep_00171.npz",
+      "seed": 171,
+      "sigma_mm": 2.0,
+      "frames": 59
+    },
+    {
+      "episode_index": 172,
+      "raw_file": "ep_00172.npz",
+      "seed": 172,
+      "sigma_mm": 2.0,
+      "frames": 81
+    },
+    {
+      "episode_index": 173,
+      "raw_file": "ep_00173.npz",
+      "seed": 173,
+      "sigma_mm": 2.0,
+      "frames": 99
+    },
+    {
+      "episode_index": 174,
+      "raw_file": "ep_00174.npz",
+      "seed": 174,
+      "sigma_mm": 2.0,
+      "frames": 55
+    },
+    {
+      "episode_index": 175,
+      "raw_file": "ep_00175.npz",
+      "seed": 175,
+      "sigma_mm": 2.0,
+      "frames": 79
+    },
+    {
+      "episode_index": 176,
+      "raw_file": "ep_00176.npz",
+      "seed": 176,
+      "sigma_mm": 2.0,
+      "frames": 76
+    },
+    {
+      "episode_index": 177,
+      "raw_file": "ep_00177.npz",
+      "seed": 177,
+      "sigma_mm": 2.0,
+      "frames": 62
+    },
+    {
+      "episode_index": 178,
+      "raw_file": "ep_00178.npz",
+      "seed": 178,
+      "sigma_mm": 2.0,
+      "frames": 49
+    },
+    {
+      "episode_index": 179,
+      "raw_file": "ep_00179.npz",
+      "seed": 179,
+      "sigma_mm": 2.0,
+      "frames": 61
+    },
+    {
+      "episode_index": 180,
+      "raw_file": "ep_00180.npz",
+      "seed": 180,
+      "sigma_mm": 2.0,
+      "frames": 140
+    },
+    {
+      "episode_index": 181,
+      "raw_file": "ep_00181.npz",
+      "seed": 181,
+      "sigma_mm": 2.0,
+      "frames": 95
+    },
+    {
+      "episode_index": 182,
+      "raw_file": "ep_00182.npz",
+      "seed": 182,
+      "sigma_mm": 2.0,
+      "frames": 58
+    },
+    {
+      "episode_index": 183,
+      "raw_file": "ep_00183.npz",
+      "seed": 183,
+      "sigma_mm": 2.0,
+      "frames": 97
+    },
+    {
+      "episode_index": 184,
+      "raw_file": "ep_00184.npz",
+      "seed": 184,
+      "sigma_mm": 2.0,
+      "frames": 49
+    },
+    {
+      "episode_index": 185,
+      "raw_file": "ep_00185.npz",
+      "seed": 185,
+      "sigma_mm": 2.0,
+      "frames": 50
+    },
+    {
+      "episode_index": 186,
+      "raw_file": "ep_00186.npz",
+      "seed": 186,
+      "sigma_mm": 2.0,
+      "frames": 93
+    },
+    {
+      "episode_index": 187,
+      "raw_file": "ep_00187.npz",
+      "seed": 187,
+      "sigma_mm": 2.0,
+      "frames": 52
+    },
+    {
+      "episode_index": 188,
+      "raw_file": "ep_00188.npz",
+      "seed": 188,
+      "sigma_mm": 2.0,
+      "frames": 81
+    },
+    {
+      "episode_index": 189,
+      "raw_file": "ep_00189.npz",
+      "seed": 189,
+      "sigma_mm": 2.0,
+      "frames": 76
+    },
+    {
+      "episode_index": 190,
+      "raw_file": "ep_00190.npz",
+      "seed": 190,
+      "sigma_mm": 2.0,
+      "frames": 89
+    },
+    {
+      "episode_index": 191,
+      "raw_file": "ep_00191.npz",
+      "seed": 191,
+      "sigma_mm": 2.0,
+      "frames": 78
+    },
+    {
+      "episode_index": 192,
+      "raw_file": "ep_00192.npz",
+      "seed": 192,
+      "sigma_mm": 2.0,
+      "frames": 92
+    },
+    {
+      "episode_index": 193,
+      "raw_file": "ep_00193.npz",
+      "seed": 193,
+      "sigma_mm": 2.0,
+      "frames": 56
+    },
+    {
+      "episode_index": 194,
+      "raw_file": "ep_00194.npz",
+      "seed": 194,
+      "sigma_mm": 2.0,
+      "frames": 59
+    },
+    {
+      "episode_index": 195,
+      "raw_file": "ep_00195.npz",
+      "seed": 195,
+      "sigma_mm": 2.0,
+      "frames": 79
+    },
+    {
+      "episode_index": 196,
+      "raw_file": "ep_00196.npz",
+      "seed": 196,
+      "sigma_mm": 2.0,
+      "frames": 99
+    },
+    {
+      "episode_index": 197,
+      "raw_file": "ep_00197.npz",
+      "seed": 197,
+      "sigma_mm": 2.0,
+      "frames": 83
+    },
+    {
+      "episode_index": 198,
+      "raw_file": "ep_00198.npz",
+      "seed": 198,
+      "sigma_mm": 2.0,
+      "frames": 172
+    },
+    {
+      "episode_index": 199,
+      "raw_file": "ep_00199.npz",
+      "seed": 199,
+      "sigma_mm": 2.0,
+      "frames": 53
+    },
+    {
+      "episode_index": 200,
+      "raw_file": "ep_00200.npz",
+      "seed": 200,
+      "sigma_mm": 2.0,
+      "frames": 57
+    },
+    {
+      "episode_index": 201,
+      "raw_file": "ep_00201.npz",
+      "seed": 201,
+      "sigma_mm": 2.0,
+      "frames": 109
+    },
+    {
+      "episode_index": 202,
+      "raw_file": "ep_00202.npz",
+      "seed": 202,
+      "sigma_mm": 2.0,
+      "frames": 66
+    },
+    {
+      "episode_index": 203,
+      "raw_file": "ep_00203.npz",
+      "seed": 203,
+      "sigma_mm": 2.0,
+      "frames": 91
+    },
+    {
+      "episode_index": 204,
+      "raw_file": "ep_00204.npz",
+      "seed": 204,
+      "sigma_mm": 2.0,
+      "frames": 86
+    },
+    {
+      "episode_index": 205,
+      "raw_file": "ep_00205.npz",
+      "seed": 205,
+      "sigma_mm": 2.0,
+      "frames": 110
+    },
+    {
+      "episode_index": 206,
+      "raw_file": "ep_00206.npz",
+      "seed": 206,
+      "sigma_mm": 2.0,
+      "frames": 76
+    },
+    {
+      "episode_index": 207,
+      "raw_file": "ep_00207.npz",
+      "seed": 207,
+      "sigma_mm": 2.0,
+      "frames": 60
+    },
+    {
+      "episode_index": 208,
+      "raw_file": "ep_00208.npz",
+      "seed": 208,
+      "sigma_mm": 2.0,
+      "frames": 62
+    },
+    {
+      "episode_index": 209,
+      "raw_file": "ep_00209.npz",
+      "seed": 209,
+      "sigma_mm": 2.0,
+      "frames": 84
+    },
+    {
+      "episode_index": 210,
+      "raw_file": "ep_00210.npz",
+      "seed": 210,
+      "sigma_mm": 2.0,
+      "frames": 133
+    },
+    {
+      "episode_index": 211,
+      "raw_file": "ep_00211.npz",
+      "seed": 211,
+      "sigma_mm": 2.0,
+      "frames": 63
+    },
+    {
+      "episode_index": 212,
+      "raw_file": "ep_00212.npz",
+      "seed": 212,
+      "sigma_mm": 2.0,
+      "frames": 94
+    },
+    {
+      "episode_index": 213,
+      "raw_file": "ep_00213.npz",
+      "seed": 213,
+      "sigma_mm": 2.0,
+      "frames": 58
+    },
+    {
+      "episode_index": 214,
+      "raw_file": "ep_00214.npz",
+      "seed": 214,
+      "sigma_mm": 2.0,
+      "frames": 60
+    },
+    {
+      "episode_index": 215,
+      "raw_file": "ep_00215.npz",
+      "seed": 215,
+      "sigma_mm": 2.0,
+      "frames": 52
+    },
+    {
+      "episode_index": 216,
+      "raw_file": "ep_00216.npz",
+      "seed": 216,
+      "sigma_mm": 2.0,
+      "frames": 98
+    },
+    {
+      "episode_index": 217,
+      "raw_file": "ep_00217.npz",
+      "seed": 217,
+      "sigma_mm": 2.0,
+      "frames": 76
+    },
+    {
+      "episode_index": 218,
+      "raw_file": "ep_00218.npz",
+      "seed": 218,
+      "sigma_mm": 2.0,
+      "frames": 74
+    },
+    {
+      "episode_index": 219,
+      "raw_file": "ep_00220.npz",
+      "seed": 220,
+      "sigma_mm": 2.0,
+      "frames": 65
+    },
+    {
+      "episode_index": 220,
+      "raw_file": "ep_00221.npz",
+      "seed": 221,
+      "sigma_mm": 2.0,
+      "frames": 56
+    },
+    {
+      "episode_index": 221,
+      "raw_file": "ep_00222.npz",
+      "seed": 222,
+      "sigma_mm": 2.0,
+      "frames": 145
+    },
+    {
+      "episode_index": 222,
+      "raw_file": "ep_00223.npz",
+      "seed": 223,
+      "sigma_mm": 2.0,
+      "frames": 74
+    },
+    {
+      "episode_index": 223,
+      "raw_file": "ep_00224.npz",
+      "seed": 224,
+      "sigma_mm": 2.0,
+      "frames": 94
+    },
+    {
+      "episode_index": 224,
+      "raw_file": "ep_00225.npz",
+      "seed": 225,
+      "sigma_mm": 2.0,
+      "frames": 104
+    },
+    {
+      "episode_index": 225,
+      "raw_file": "ep_00226.npz",
+      "seed": 226,
+      "sigma_mm": 2.0,
+      "frames": 97
+    },
+    {
+      "episode_index": 226,
+      "raw_file": "ep_00227.npz",
+      "seed": 227,
+      "sigma_mm": 2.0,
+      "frames": 87
+    },
+    {
+      "episode_index": 227,
+      "raw_file": "ep_00228.npz",
+      "seed": 228,
+      "sigma_mm": 2.0,
+      "frames": 52
+    },
+    {
+      "episode_index": 228,
+      "raw_file": "ep_00229.npz",
+      "seed": 229,
+      "sigma_mm": 2.0,
+      "frames": 58
+    },
+    {
+      "episode_index": 229,
+      "raw_file": "ep_00230.npz",
+      "seed": 230,
+      "sigma_mm": 2.0,
+      "frames": 85
+    },
+    {
+      "episode_index": 230,
+      "raw_file": "ep_00231.npz",
+      "seed": 231,
+      "sigma_mm": 2.0,
+      "frames": 66
+    },
+    {
+      "episode_index": 231,
+      "raw_file": "ep_00232.npz",
+      "seed": 232,
+      "sigma_mm": 2.0,
+      "frames": 56
+    },
+    {
+      "episode_index": 232,
+      "raw_file": "ep_00233.npz",
+      "seed": 233,
+      "sigma_mm": 2.0,
+      "frames": 83
+    },
+    {
+      "episode_index": 233,
+      "raw_file": "ep_00234.npz",
+      "seed": 234,
+      "sigma_mm": 2.0,
+      "frames": 112
+    },
+    {
+      "episode_index": 234,
+      "raw_file": "ep_00235.npz",
+      "seed": 235,
+      "sigma_mm": 2.0,
+      "frames": 97
+    },
+    {
+      "episode_index": 235,
+      "raw_file": "ep_00236.npz",
+      "seed": 236,
+      "sigma_mm": 2.0,
+      "frames": 86
+    },
+    {
+      "episode_index": 236,
+      "raw_file": "ep_00237.npz",
+      "seed": 237,
+      "sigma_mm": 2.0,
+      "frames": 82
+    },
+    {
+      "episode_index": 237,
+      "raw_file": "ep_00238.npz",
+      "seed": 238,
+      "sigma_mm": 2.0,
+      "frames": 83
+    },
+    {
+      "episode_index": 238,
+      "raw_file": "ep_00239.npz",
+      "seed": 239,
+      "sigma_mm": 2.0,
+      "frames": 73
+    }
+  ],
+  "normalisation": {
+    "stats_scope": "train",
+    "stats_frames": 17014,
+    "inactive_rule": "standard deviation over the training-split frames below 1e-06 (SI units), or, for the 18 taxel channels, below 0.1 x the largest taxel standard deviation; observation.state[3] (gripper width) is always masked (constant by design, docs/PROTOCOL.md \u00a710.10); masked statistics are mean 0, std 1e+06, min -1e+06, max 1e+06, quantiles q01/q10 -1e+06, q50 0, q90/q99 1e+06",
+    "masked_channels": {
+      "observation.state": [
+        3
+      ],
+      "observation.environment_state": [],
+      "action": []
+    },
+    "masked_channels_notouch": {
+      "observation.state": [
+        3
+      ],
+      "observation.environment_state": [],
+      "action": []
+    },
+    "masked_channel_reasons": {
+      "observation.state": {
+        "3": "constant by design, docs/PROTOCOL.md \u00a710.10"
+      },
+      "observation.environment_state": {},
+      "action": {}
+    },
+    "masked_channel_reasons_notouch": {
+      "observation.state": {
+        "3": "constant by design, docs/PROTOCOL.md \u00a710.10"
+      },
+      "observation.environment_state": {},
+      "action": {}
+    },
+    "always_masked": {
+      "observation.state": [
+        3
+      ]
+    },
+    "masked_channel_names": {
+      "observation.state": [
+        "gripper_width"
+      ],
+      "observation.environment_state": [],
+      "action": []
+    },
+    "n_taxels": 18,
+    "n_active_taxels": 18,
+    "taxel_std_over_largest": {
+      "taxel_left_00": 0.9503653591386582,
+      "taxel_left_01": 0.9171967818607547,
+      "taxel_left_02": 0.9231911936237299,
+      "taxel_left_10": 0.8473761707523174,
+      "taxel_left_11": 0.9059843902316841,
+      "taxel_left_12": 0.8962784798028695,
+      "taxel_left_20": 0.8617536460741119,
+      "taxel_left_21": 1.0,
+      "taxel_left_22": 0.9594196877408897,
+      "taxel_right_00": 0.8860970143209592,
+      "taxel_right_01": 0.868038358283719,
+      "taxel_right_02": 0.9298418470258707,
+      "taxel_right_10": 0.8494279031825518,
+      "taxel_right_11": 0.8419436264940476,
+      "taxel_right_12": 0.8174761384153804,
+      "taxel_right_20": 0.9064357736609857,
+      "taxel_right_21": 0.9289643491796081,
+      "taxel_right_22": 0.824214403589039
+    },
+    "protected_channels": {
+      "observation.state": [
+        0,
+        1,
+        2
+      ],
+      "action": [
+        0,
+        1,
+        2
+      ]
+    },
+    "files": "meta/stats.json (masked, used for training); meta/stats_measured_train.json (measured, unmasked)"
+  },
+  "dataset_folders": {
+    "touch": {
+      "root": "data/lerobot/tactile_touch",
+      "folder_sha256": "46e834187444052ad493d8c7c1ac95ddb536c522b53ec814771a1bdc583d203a"
+    },
+    "notouch": {
+      "root": "data/lerobot/tactile_notouch",
+      "folder_sha256": "444d7f7ce49d6cddc2764435b9efc8a23ce113ded5d563e17e10ba8bd0375dda"
+    }
+  },
+  "sensor_saturation": {
+    "limits_source": "sim/constants.py",
+    "n_episodes": 239,
+    "groups": {
+      "taxels": {
+        "limit": 70.0,
+        "episodes_at_limit": 1,
+        "frames_at_limit": 1,
+        "values_beyond_limit": 0,
+        "max_abs": 70.0
+      },
+      "wrist_force": {
+        "limit": 150.0,
+        "episodes_at_limit": 0,
+        "frames_at_limit": 0,
+        "values_beyond_limit": 0,
+        "max_abs": 33.883766174316406
+      },
+      "wrist_torque": {
+        "limit": 15.0,
+        "episodes_at_limit": 0,
+        "frames_at_limit": 0,
+        "values_beyond_limit": 0,
+        "max_abs": 3.477248430252075
+      }
+    },
+    "episodes_at_limit": 1,
+    "episode_indices_at_limit": [
+      150
+    ],
+    "note": "episode indices refer to the list counted here; values beyond the limit mean the recording was made without the environment's clipping"
+  },
+  "datasets": {
+    "touch": {
+      "root": "data/lerobot/tactile_touch",
+      "repo_id": "local/tactile_touch",
+      "obs_mode": "touch",
+      "feature_shapes": {
+        "observation.state": [
+          4
+        ],
+        "observation.environment_state": [
+          26
+        ],
+        "action": [
+          3
+        ]
+      },
+      "feature_dtypes": {
+        "observation.state": "float32",
+        "observation.environment_state": "float32",
+        "action": "float32"
+      },
+      "n_episodes": 239,
+      "n_frames": 19030,
+      "episode_lengths": [
+        68,
+        88,
+        103,
+        68,
+        92,
+        59,
+        91,
+        56,
+        94,
+        58,
+        59,
+        70,
+        68,
+        73,
+        92,
+        62,
+        90,
+        98,
+        89,
+        73,
+        81,
+        117,
+        88,
+        113,
+        60,
+        107,
+        80,
+        81,
+        53,
+        48,
+        100,
+        69,
+        56,
+        55,
+        86,
+        84,
+        59,
+        84,
+        97,
+        58,
+        60,
+        66,
+        149,
+        89,
+        75,
+        75,
+        62,
+        88,
+        114,
+        91,
+        79,
+        86,
+        42,
+        115,
+        98,
+        67,
+        100,
+        92,
+        120,
+        82,
+        81,
+        78,
+        43,
+        64,
+        63,
+        123,
+        61,
+        56,
+        63,
+        135,
+        57,
+        47,
+        93,
+        47,
+        64,
+        69,
+        83,
+        143,
+        97,
+        83,
+        96,
+        94,
+        84,
+        54,
+        74,
+        94,
+        69,
+        105,
+        61,
+        86,
+        74,
+        63,
+        91,
+        75,
+        55,
+        81,
+        76,
+        74,
+        81,
+        83,
+        64,
+        73,
+        80,
+        86,
+        54,
+        93,
+        54,
+        90,
+        106,
+        54,
+        81,
+        57,
+        66,
+        97,
+        74,
+        77,
+        84,
+        79,
+        90,
+        153,
+        61,
+        69,
+        68,
+        66,
+        90,
+        55,
+        98,
+        59,
+        56,
+        46,
+        62,
+        48,
+        71,
+        92,
+        72,
+        73,
+        90,
+        53,
+        88,
+        55,
+        146,
+        55,
+        62,
+        69,
+        60,
+        116,
+        85,
+        59,
+        94,
+        76,
+        95,
+        82,
+        59,
+        172,
+        80,
+        57,
+        90,
+        107,
+        84,
+        60,
+        59,
+        88,
+        91,
+        88,
+        81,
+        59,
+        89,
+        63,
+        59,
+        100,
+        128,
+        59,
+        81,
+        99,
+        55,
+        79,
+        76,
+        62,
+        49,
+        61,
+        140,
+        95,
+        58,
+        97,
+        49,
+        50,
+        93,
+        52,
+        81,
+        76,
+        89,
+        78,
+        92,
+        56,
+        59,
+        79,
+        99,
+        83,
+        172,
+        53,
+        57,
+        109,
+        66,
+        91,
+        86,
+        110,
+        76,
+        60,
+        62,
+        84,
+        133,
+        63,
+        94,
+        58,
+        60,
+        52,
+        98,
+        76,
+        74,
+        65,
+        56,
+        145,
+        74,
+        94,
+        104,
+        97,
+        87,
+        52,
+        58,
+        85,
+        66,
+        56,
+        83,
+        112,
+        97,
+        86,
+        82,
+        83,
+        73
+      ],
+      "layout_sha256": "61f3251e336ccea36bd8216e3c2e1f9ba566dc734f4b6c71f28fc3b6eefc5082",
+      "shared_content_sha256": "b492c6bb826375bf95707215494e20896d5f5584d791738f43356af7236b5623",
+      "roundtrip_exact": {
+        "observation.state": true,
+        "observation.environment_state": true,
+        "action": true
+      },
+      "all_finite": true,
+      "stats_check": {
+        "ok": true,
+        "problems": [],
+        "masked_channel_names": {
+          "observation.state": [
+            "gripper_width"
+          ],
+          "observation.environment_state": [],
+          "action": []
+        },
+        "max_abs_diff_active_vs_recomputed": {
+          "observation.state": 0.0,
+          "observation.environment_state": 0.0,
+          "action": 0.0
+        },
+        "min_std": {
+          "observation.state": 0.00574734642516047,
+          "observation.environment_state": 0.006124436406419501,
+          "action": 0.0005494568180968569
+        }
+      },
+      "leak_check": {
+        "episodes_with_truth_checked": 239,
+        "episodes_without_truth": 0,
+        "n_leaks": 0,
+        "leaks": [],
+        "min_gap_to_truth_m": 6.449505659889346e-06,
+        "tolerance_m": 1e-07,
+        "feature_keys_written": [
+          "observation.state",
+          "observation.environment_state",
+          "action"
+        ],
+        "scope": "exact copies of the true hole xy: adjacent column pairs (any frame); single columns holding x or y for at least half an episode in two or more episodes, in m or mm, absolute or relative to the nominal position; any affine function of x or y (scaled, offset, sign-flipped) in any single column on frames 0-3, by regression over episodes; the estimate's error against the truth must have about the nominal standard deviation. Non-linear functions, and copies that appear only after frame 3, are not detected.",
+        "regression": {
+          "evaluated": true,
+          "frames": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "ratio_limit": 0.5,
+          "n_episodes": 239,
+          "flagged": [],
+          "estimate_only_residual_mm": [
+            1.9595103158392089,
+            1.8760969515681647
+          ],
+          "smallest_residual_ratio": {
+            "ratio": 0.9758376647029311,
+            "feature": "observation.state",
+            "column": 0,
+            "frame": 2,
+            "axis": "x"
+          }
+        },
+        "estimate_noise": {
+          "evaluated": true,
+          "sigma_mm": 2.0,
+          "estimate_error_std_mm": [
+            2.055414843003238,
+            2.0394276639405935
+          ],
+          "accepted_range_mm": [
+            1.0,
+            3.0
+          ],
+          "plausible": true
+        },
+        "passed": true,
+        "numeric_check_done": true
+      },
+      "load_check": {
+        "n_frames": 19030,
+        "n_episodes": 239,
+        "fps": 20,
+        "batch_shapes": {
+          "observation.state": [
+            32,
+            4
+          ],
+          "observation.environment_state": [
+            32,
+            26
+          ],
+          "action": [
+            32,
+            3
+          ]
+        },
+        "batch_dtypes": {
+          "observation.state": "torch.float32",
+          "observation.environment_state": "torch.float32",
+          "action": "torch.float32"
+        },
+        "batch_keys": [
+          "action",
+          "episode_index",
+          "frame_index",
+          "index",
+          "observation.environment_state",
+          "observation.state",
+          "task",
+          "task_index",
+          "timestamp"
+        ],
+        "task": "insert the peg into the hole",
+        "n_train_frames_via_episodes_arg": 17014,
+        "stats_equal_stats_file": true
+      },
+      "folder_sha256": "46e834187444052ad493d8c7c1ac95ddb536c522b53ec814771a1bdc583d203a"
+    },
+    "notouch": {
+      "root": "data/lerobot/tactile_notouch",
+      "repo_id": "local/tactile_notouch",
+      "obs_mode": "notouch",
+      "feature_shapes": {
+        "observation.state": [
+          4
+        ],
+        "observation.environment_state": [
+          2
+        ],
+        "action": [
+          3
+        ]
+      },
+      "feature_dtypes": {
+        "observation.state": "float32",
+        "observation.environment_state": "float32",
+        "action": "float32"
+      },
+      "n_episodes": 239,
+      "n_frames": 19030,
+      "episode_lengths": [
+        68,
+        88,
+        103,
+        68,
+        92,
+        59,
+        91,
+        56,
+        94,
+        58,
+        59,
+        70,
+        68,
+        73,
+        92,
+        62,
+        90,
+        98,
+        89,
+        73,
+        81,
+        117,
+        88,
+        113,
+        60,
+        107,
+        80,
+        81,
+        53,
+        48,
+        100,
+        69,
+        56,
+        55,
+        86,
+        84,
+        59,
+        84,
+        97,
+        58,
+        60,
+        66,
+        149,
+        89,
+        75,
+        75,
+        62,
+        88,
+        114,
+        91,
+        79,
+        86,
+        42,
+        115,
+        98,
+        67,
+        100,
+        92,
+        120,
+        82,
+        81,
+        78,
+        43,
+        64,
+        63,
+        123,
+        61,
+        56,
+        63,
+        135,
+        57,
+        47,
+        93,
+        47,
+        64,
+        69,
+        83,
+        143,
+        97,
+        83,
+        96,
+        94,
+        84,
+        54,
+        74,
+        94,
+        69,
+        105,
+        61,
+        86,
+        74,
+        63,
+        91,
+        75,
+        55,
+        81,
+        76,
+        74,
+        81,
+        83,
+        64,
+        73,
+        80,
+        86,
+        54,
+        93,
+        54,
+        90,
+        106,
+        54,
+        81,
+        57,
+        66,
+        97,
+        74,
+        77,
+        84,
+        79,
+        90,
+        153,
+        61,
+        69,
+        68,
+        66,
+        90,
+        55,
+        98,
+        59,
+        56,
+        46,
+        62,
+        48,
+        71,
+        92,
+        72,
+        73,
+        90,
+        53,
+        88,
+        55,
+        146,
+        55,
+        62,
+        69,
+        60,
+        116,
+        85,
+        59,
+        94,
+        76,
+        95,
+        82,
+        59,
+        172,
+        80,
+        57,
+        90,
+        107,
+        84,
+        60,
+        59,
+        88,
+        91,
+        88,
+        81,
+        59,
+        89,
+        63,
+        59,
+        100,
+        128,
+        59,
+        81,
+        99,
+        55,
+        79,
+        76,
+        62,
+        49,
+        61,
+        140,
+        95,
+        58,
+        97,
+        49,
+        50,
+        93,
+        52,
+        81,
+        76,
+        89,
+        78,
+        92,
+        56,
+        59,
+        79,
+        99,
+        83,
+        172,
+        53,
+        57,
+        109,
+        66,
+        91,
+        86,
+        110,
+        76,
+        60,
+        62,
+        84,
+        133,
+        63,
+        94,
+        58,
+        60,
+        52,
+        98,
+        76,
+        74,
+        65,
+        56,
+        145,
+        74,
+        94,
+        104,
+        97,
+        87,
+        52,
+        58,
+        85,
+        66,
+        56,
+        83,
+        112,
+        97,
+        86,
+        82,
+        83,
+        73
+      ],
+      "layout_sha256": "61f3251e336ccea36bd8216e3c2e1f9ba566dc734f4b6c71f28fc3b6eefc5082",
+      "shared_content_sha256": "b492c6bb826375bf95707215494e20896d5f5584d791738f43356af7236b5623",
+      "roundtrip_exact": {
+        "observation.state": true,
+        "observation.environment_state": true,
+        "action": true
+      },
+      "all_finite": true,
+      "stats_check": {
+        "ok": true,
+        "problems": [],
+        "masked_channel_names": {
+          "observation.state": [
+            "gripper_width"
+          ],
+          "observation.environment_state": [],
+          "action": []
+        },
+        "max_abs_diff_active_vs_recomputed": {
+          "observation.state": 0.0,
+          "observation.environment_state": 0.0,
+          "action": 0.0
+        },
+        "min_std": {
+          "observation.state": 0.00574734642516047,
+          "observation.environment_state": 0.006124436406419501,
+          "action": 0.0005494568180968569
+        }
+      },
+      "leak_check": {
+        "episodes_with_truth_checked": 239,
+        "episodes_without_truth": 0,
+        "n_leaks": 0,
+        "leaks": [],
+        "min_gap_to_truth_m": 6.449505659889346e-06,
+        "tolerance_m": 1e-07,
+        "feature_keys_written": [
+          "observation.state",
+          "observation.environment_state",
+          "action"
+        ],
+        "scope": "exact copies of the true hole xy: adjacent column pairs (any frame); single columns holding x or y for at least half an episode in two or more episodes, in m or mm, absolute or relative to the nominal position; any affine function of x or y (scaled, offset, sign-flipped) in any single column on frames 0-3, by regression over episodes; the estimate's error against the truth must have about the nominal standard deviation. Non-linear functions, and copies that appear only after frame 3, are not detected.",
+        "regression": {
+          "evaluated": true,
+          "frames": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "ratio_limit": 0.5,
+          "n_episodes": 239,
+          "flagged": [],
+          "estimate_only_residual_mm": [
+            1.9595103158392089,
+            1.8760969515681647
+          ],
+          "smallest_residual_ratio": {
+            "ratio": 0.9758376647029311,
+            "feature": "observation.state",
+            "column": 0,
+            "frame": 2,
+            "axis": "x"
+          }
+        },
+        "estimate_noise": {
+          "evaluated": true,
+          "sigma_mm": 2.0,
+          "estimate_error_std_mm": [
+            2.055414843003238,
+            2.0394276639405935
+          ],
+          "accepted_range_mm": [
+            1.0,
+            3.0
+          ],
+          "plausible": true
+        },
+        "passed": true,
+        "numeric_check_done": true
+      },
+      "load_check": {
+        "n_frames": 19030,
+        "n_episodes": 239,
+        "fps": 20,
+        "batch_shapes": {
+          "observation.state": [
+            32,
+            4
+          ],
+          "observation.environment_state": [
+            32,
+            2
+          ],
+          "action": [
+            32,
+            3
+          ]
+        },
+        "batch_dtypes": {
+          "observation.state": "torch.float32",
+          "observation.environment_state": "torch.float32",
+          "action": "torch.float32"
+        },
+        "batch_keys": [
+          "action",
+          "episode_index",
+          "frame_index",
+          "index",
+          "observation.environment_state",
+          "observation.state",
+          "task",
+          "task_index",
+          "timestamp"
+        ],
+        "task": "insert the peg into the hole",
+        "n_train_frames_via_episodes_arg": 17014,
+        "stats_equal_stats_file": true
+      },
+      "folder_sha256": "444d7f7ce49d6cddc2764435b9efc8a23ce113ded5d563e17e10ba8bd0375dda"
+    }
+  },
+  "leak_audit": {
+    "source": "simulator, re-created from the episode seed",
+    "episodes_truth_recovered": 239,
+    "episodes_first_frame_not_reproduced": 0,
+    "episodes_truth_already_in_raw": 0,
+    "identity_check": "first-frame hole estimate and end-effector position within 1e-06 m of a fresh reset with the episode seed",
+    "episodes_gripper_width_differs": 0,
+    "max_first_frame_gripper_width_diff_m": 0.0,
+    "replay": {
+      "replayed_action": "action_executed",
+      "episodes_replayed": 239,
+      "steps_replayed": 19030,
+      "episodes_reproduced": 239,
+      "episodes_not_reproduced": 0,
+      "max_abs_obs_diff": 0.0,
+      "criterion": "from env.reset(seed), stepping action_executed reproduces every stored observation (state, hole_estimate, touch_taxels, wrist_ft as float32) bit for bit, the episode does not end early, and the final success flag matches",
+      "not_reproduced": []
+    }
+  },
+  "checks": {
+    "episode_layout_match": true,
+    "episode_lengths_match_source": true,
+    "shared_content_match": true,
+    "roundtrip_exact": true,
+    "feature_dims_ok": true,
+    "dtypes_float32": true,
+    "loaders_agree_on_counts": true,
+    "all_finite": true,
+    "stats_ok": true,
+    "loader_stats_equal_stats_file": true,
+    "no_leak": true,
+    "no_leak_numeric_check_done": true,
+    "estimate_noise_matches_sigma": true,
+    "leak_audit_complete": true,
+    "audit_replay_executed_reproduces_all": true,
+    "raw_scene_matches_current_env": true,
+    "folder_hash_stable": true
+  },
+  "required_checks": [
+    "episode_layout_match",
+    "episode_lengths_match_source",
+    "shared_content_match",
+    "roundtrip_exact",
+    "feature_dims_ok",
+    "dtypes_float32",
+    "loaders_agree_on_counts",
+    "all_finite",
+    "stats_ok",
+    "loader_stats_equal_stats_file",
+    "no_leak",
+    "estimate_noise_matches_sigma",
+    "leak_audit_complete",
+    "audit_replay_executed_reproduces_all",
+    "raw_scene_matches_current_env",
+    "folder_hash_stable"
+  ],
+  "all_checks_passed": true,
+  "notes": [
+    "Normalisation statistics of the three features are measured on the training-split frames only; inactive channels are masked (see 'normalisation').",
+    "Per-episode statistics stored by the dataset library in meta/episodes are not masked; training reads meta/stats.json.",
+    "Both variants hold all used episodes; the split is applied at load time by episode id."
+  ]
+}

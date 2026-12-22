@@ -1,0 +1,32 @@
+# Colab training environment (docs/PROTOCOL.md §10.22). Install with:
+#     python scripts/colab/colab_setup.py --out /content/drive/MyDrive/tactile-il/out
+# which runs pip with a constraints file pinning Colab's preinstalled CUDA torch and
+# torchvision to the versions already installed, so pip never replaces them. LeRobot 0.7.0
+# accepts torch >=2.7,<2.16 and torchvision >=0.22,<0.30; Colab's torch 2.14.1+cu130
+# satisfies that.
+#
+# Pins below are the versions this machine runs (requirements-lock.txt), so the Colab
+# training stack matches the local evaluation stack except for torch/torchvision (CUDA
+# build on Colab) and Python (Colab's own). The torch, CUDA and cuDNN versions are recorded in
+# every run's results/train/<run>.json; the Python version is not.
+#
+# Local versions (Python 3.12.3, CPU): torch 2.15.0+cpu, torchvision 0.29.2+cpu,
+# lerobot 0.7.0, mujoco 4.1.0, numpy 2.2.6, diffusers 0.39.0, datasets 5.2.0,
+# huggingface-hub 1.33.0, accelerate 1.16.0, pyarrow 26.0.1, pandas 2.3.3,
+# safetensors 0.8.0, draccus 0.11.6, einops 0.8.2, torchcodec 0.17.0+cpu, av 15.1.0.
+
+lerobot[dataset,diffusion,training]==0.7.0
+mujoco==4.1.0
+# lerobot 0.7.0 requires numpy <2.3; a plain install on Colab was seen to leave numpy 2.4.6,
+# outside that range. Pinning makes it explicit.
+numpy==2.2.6
+diffusers==0.39.0
+datasets==5.2.0
+huggingface-hub==1.33.0
+accelerate==1.16.0
+pyarrow==26.0.1
+pandas==2.3.3
+safetensors==0.8.0
+draccus==0.11.6
+einops==0.8.2
+av==15.1.0

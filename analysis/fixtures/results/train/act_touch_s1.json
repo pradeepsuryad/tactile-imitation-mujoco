@@ -1,0 +1,45 @@
+{
+ "run": "act_touch_s1",
+ "policy": "act",
+ "obs": "touch",
+ "seed": 1,
+ "steps": 4000,
+ "wall_s": 604.5353798815831,
+ "final_train_loss": 0.15358603539095497,
+ "val_loss": 0.14688486341931795,
+ "framework": "synthetic-fixture",
+ "synthetic": true,
+ "policy_cli_args": [
+  "--policy.type=act",
+  "--policy.dim_model=128",
+  "--policy.n_heads=4",
+  "--policy.dim_feedforward=512",
+  "--policy.n_encoder_layers=2",
+  "--policy.n_decoder_layers=1",
+  "--policy.n_vae_encoder_layers=2",
+  "--policy.chunk_size=20",
+  "--policy.n_action_steps=10",
+  "--policy.use_vae=true",
+  "--policy.kl_weight=10.0",
+  "--policy.optimizer_lr=0.0001",
+  "--policy.normalization_mapping={\"VISUAL\":\"MEAN_STD\",\"STATE\":\"MEAN_STD\",\"ENV\":\"MEAN_STD\",\"ACTION\":\"MEAN_STD\"}"
+ ],
+ "device": "cuda",
+ "gpu_name": "SYNTHETIC-GPU",
+ "torch_version": "2.14.1+cu126",
+ "cuda_version": "12.6",
+ "cudnn_version": 91002,
+ "lerobot_version": "0.7.0",
+ "n_resumes": 0,
+ "steps_per_s": 21.838318842701938,
+ "wall_s_all_sessions": 3200.201051931308,
+ "sessions": [
+  {
+   "resumed": false,
+   "device": "cuda",
+   "fast_data": true
+  }
+ ],
+ "fast_data": true,
+ "fast_data_proof": "results/proofs/fastdata_proof.json"
+}

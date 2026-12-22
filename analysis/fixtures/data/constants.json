@@ -1,0 +1,8 @@
+{
+ "synthetic": true,
+ "PAD_LAYOUT": "dome3",
+ "TAXEL_RANGE_N": 70.0,
+ "WRIST_FORCE_RANGE_N": 150.0,
+ "WRIST_TORQUE_RANGE_NM": 15.0,
+ "CONTROLLER_FORCE_LIMIT_N": 40.0
+}
